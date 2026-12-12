@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turnieje CS2 - lista</title>
+<style>
+:root{--bg:#0f1216;--card:#171b21;--tx:#eef1f5;--mut:#8b95a5;--ac:#ff6a2b;--bd:#262c35}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f7;--card:#fff;--tx:#161a1f;--mut:#667085;--bd:#e3e6ea}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.8rem;margin:0}
+h1 span{color:var(--ac)}
+.sub{color:var(--mut);margin:4px 0 18px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+.lab{color:var(--mut);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 14px;font-size:.9rem;cursor:pointer}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:600}
+input,select{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:9px 12px;font-size:.95rem}
+input{flex:1;min-width:180px}
+.list{display:grid;gap:10px;margin-top:14px}
+.t{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;text-decoration:none;color:inherit}
+.t:hover{border-color:var(--ac)}
+.logo{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:1.1rem;color:#fff}
+.name{font-weight:700;margin:0}
+.meta{color:var(--mut);font-size:.88rem;margin-top:2px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:.75rem;font-weight:700;border-radius:6px;padding:2px 8px;background:var(--bd)}
+.tag.mode{background:var(--ac);color:#fff}
+.right{text-align:right}
+.prize{font-weight:800;font-size:1.15rem;color:var(--ac)}
+.when{color:var(--mut);font-size:.85rem}
+.note{background:var(--card);border:1px dashed var(--bd);border-radius:12px;padding:12px;color:var(--mut);font-size:.88rem;margin:16px 0}
+.empty{text-align:center;color:var(--mut);padding:40px 0}
+@media (max-width:560px){.t{grid-template-columns:48px 1fr}.right{grid-column:1/-1;text-align:left;display:flex;justify-content:space-between;align-items:baseline}.logo{width:48px;height:48px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Turnieje <span>CS2</span></h1>
+<p class="sub">Najbliższe turnieje ze wszystkich platform w jednym miejscu: 1v1, 2v2, 5v5.</p>
+
+<div class="note" id="note" style="display:none"><b>Pokazuję dane przykładowe</b>, bo nie znalazłem żadnych prawdziwych turniejów. Strona musi być opublikowana (np. na GitHub Pages), żeby wczytać dane z pliku tournaments.json.</div>
+
+<div class="bar"><input id="q" type="search" placeholder="Szukaj: nazwa, organizator..."><select id="sort"><option value="date">Sortuj: najbliższe</option><option value="prize">Sortuj: nagroda</option></select></div>
+<div class="lab">Tryb</div><div class="bar" id="modes"></div>
+<div class="lab">Platforma</div><div class="bar" id="plats"></div>
+<div class="list" id="list"></div>
+</main>
+
+<script>
+// ====== USTAWIENIA ======
+// Wklej tu adres opublikowanego arkusza Google (CSV) z turniejami dodawanymi recznie. Pusty = bez recznych.
+const SHEET_CSV_URL="";
+// ========================
+const day=86400000, now=Date.now();
+const DEMO=[
+  {nazwa:"PRZYKŁAD Aim Duel Cup",platforma:"FACEIT",organizator:"Organizator A",tryb:"1v1",prize:500,waluta:"EUR",start:now+0.4*day,url:"#"},
+  {nazwa:"PRZYKŁAD Weekend Open 5v5",platforma:"Vieforit",organizator:"Vieforit",tryb:"5v5",prize:2000,waluta:"PLN",start:now+1.2*day,url:"#"},
+  {nazwa:"PRZYKŁAD Wingman Series",platforma:"Challengermode",organizator:"Organizator B",tryb:"2v2",prize:300,waluta:"EUR",start:now+2.1*day,url:"#"}
+];
+let TURNIEJE=[];
+function parseCSV(t){
+  const rows=[];let row=[],f="",q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c==='"')q=true;
+    else if(c===","){row.push(f);f=""}
+    else if(c==="\n"){row.push(f);rows.push(row);row=[];f=""}
+    else if(c!=="\r")f+=c}
+  if(f||row.length){row.push(f);rows.push(row)}
+  return rows;
+}
+// kolumny arkusza: nazwa | platforma | organizator | tryb | nagroda | waluta | data (RRRR-MM-DD GG:MM) | link
+function fromSheet(csv){
+  const rows=parseCSV(csv).slice(1);
+  return rows.filter(r=>r[0]&&r[6]).map(r=>({nazwa:r[0].trim(),platforma:(r[1]||"Inne").trim(),organizator:(r[2]||"").trim(),tryb:(r[3]||"5v5").trim(),
+    prize:parseFloat((r[4]||"").replace(/\s/g,"").replace(",","."))||null,waluta:(r[5]||"PLN").trim().toUpperCase(),
+    start:new Date(r[6].trim().replace(" ","T")).getTime(),url:(r[7]||"#").trim(),reczny:true})).filter(t=>t.start);
+}
+async function load(){
+  let auto=[],man=[],ok=false;
+  try{const r=await fetch("tournaments.json?"+Date.now());if(r.ok){auto=await r.json();ok=true}}catch(e){}
+  if(SHEET_CSV_URL){try{const r=await fetch(SHEET_CSV_URL);if(r.ok){man=fromSheet(await r.text());ok=true}}catch(e){}}
+  TURNIEJE=[...auto,...man];
+  if(!TURNIEJE.length){TURNIEJE=DEMO;document.getElementById("note").style.display="block"}
+  draw();
+}
+const KURS={EUR:4.3,PLN:1,USD:4.0}; // do sortowania wg nagrody
+const KOLORY=["#ff6a2b","#2b7bff","#1fae6b","#a855f7","#e5484d","#0ea5b7","#d19a00"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kolor=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return KOLORY[h%KOLORY.length]};
+let fMode="Wszystkie",fPlat="Wszystkie";
+
+function chips(el,vals,cur,set){
+  el.innerHTML=["Wszystkie",...vals].map(v=>`<button class="chip ${v===cur?"on":""}" data-v="${esc(v)}">${esc(v)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{set(b.dataset.v);draw()});
+}
+function kiedy(ts){
+  const d=ts-Date.now(),h=d/3600000;
+  if(h<1)return "za chwilę";
+  if(h<24)return `za ${Math.round(h)} godz.`;
+  const days=Math.floor(h/24);
+  return days===1?"jutro":`za ${days} dni`;
+}
+function draw(){
+  const up=TURNIEJE.filter(t=>t.start>Date.now());
+  chips($("modes"),[...new Set(up.map(t=>t.tryb))].sort(),fMode,v=>fMode=v);
+  chips($("plats"),[...new Set(up.map(t=>t.platforma))].sort(),fPlat,v=>fPlat=v);
+  const q=$("q").value.trim().toLowerCase();
+  let l=up.filter(t=>(fMode==="Wszystkie"||t.tryb===fMode)&&(fPlat==="Wszystkie"||t.platforma===fPlat)&&(!q||(t.nazwa+" "+t.organizator+" "+t.platforma).toLowerCase().includes(q)));
+  l.sort($("sort").value==="prize"?(a,b)=>b.prize*(KURS[b.waluta]||1)-a.prize*(KURS[a.waluta]||1):(a,b)=>a.start-b.start);
+  $("list").innerHTML=l.length?l.map(t=>{
+    const dt=new Date(t.start).toLocaleString("pl-PL",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+    return `<a class="t" href="${esc(t.url)}" target="_blank" rel="noopener">
+      <div class="logo" style="background:${kolor(t.platforma)}">${esc(t.platforma.slice(0,2).toUpperCase())}</div>
+      <div><p class="name">${esc(t.nazwa)}</p>
+        <div class="meta">${esc(t.platforma)} · ${esc(t.organizator)}</div>
+        <div class="tags"><span class="tag mode">${esc(t.tryb)}</span>${t.reczny?'<span class="tag">dodane ręcznie</span>':""}</div></div>
+      <div class="right"><div class="prize">${t.prize?t.prize.toLocaleString("pl-PL")+" "+esc(t.waluta):"nagroda: sprawdź"}</div>
+        <div class="when">${esc(dt)} · ${kiedy(t.start)}</div></div></a>`}).join(""):'<div class="empty">Brak turniejów dla tych filtrów.</div>';
+}
+$("q").oninput=draw;$("sort").onchange=draw;load();
+</script>
+</body>
+</html>

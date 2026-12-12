@@ -1,0 +1,25 @@
+name: Aktualizacja turniejow
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # co 3 godziny
+  workflow_dispatch: {}       # reczne uruchomienie przyciskiem
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pobierz turnieje z FACEIT
+        env:
+          FACEIT_API_KEY: ${{ secrets.FACEIT_API_KEY }}
+        run: python scripts/fetch_faceit.py
+      - name: Zapisz zmiany
+        run: |
+          git config user.name "turnieje-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add tournaments.json
+          git diff --cached --quiet || (git commit -m "Aktualizacja turniejow" && git push)

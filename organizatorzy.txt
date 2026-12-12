@@ -1,0 +1,2 @@
+# Wpisz nazwy organizatorow z FACEIT, po jednej w linii (np. nazwa organizatora tak, jak widac ja na FACEIT).
+# Zostaw tylko ten komentarz, a strona pobierze WSZYSTKIE nadchodzace turnieje CS2.
