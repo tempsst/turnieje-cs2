@@ -22,7 +22,12 @@ input{flex:1;min-width:180px}
 .list{display:grid;gap:10px;margin-top:14px}
 .t{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;text-decoration:none;color:inherit}
 .t:hover{border-color:var(--ac)}
-.logo{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:1.1rem;color:#fff}
+.logo{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:.8rem;color:#fff;overflow:hidden;background:#fff}
+.logo img{width:100%;height:100%;object-fit:cover}
+.rng{display:grid;grid-template-columns:auto 1fr 90px;gap:10px;align-items:center;margin:4px 0;font-size:.9rem}
+.rng input[type=range]{width:100%;accent-color:var(--ac)}
+.rng b{text-align:right}
+.tag.item{background:#2b7bff;color:#fff}
 .name{font-weight:700;margin:0}
 .meta{color:var(--mut);font-size:.88rem;margin-top:2px}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
@@ -43,9 +48,13 @@ input{flex:1;min-width:180px}
 
 <div class="note" id="note" style="display:none"><b>Pokazuję dane przykładowe</b>, bo nie znalazłem żadnych prawdziwych turniejów. Strona musi być opublikowana (np. na GitHub Pages), żeby wczytać dane z pliku tournaments.json.</div>
 
-<div class="bar"><input id="q" type="search" placeholder="Szukaj: nazwa, organizator..."><select id="sort"><option value="date">Sortuj: najbliższe</option><option value="prize">Sortuj: nagroda</option></select></div>
+<div class="bar"><input id="q" type="search" placeholder="Szukaj: nazwa, organizator..."><select id="sort"><option value="date">Sortuj: data</option><option value="prize">Sortuj: pula nagród</option></select></div>
 <div class="lab">Tryb</div><div class="bar" id="modes"></div>
 <div class="lab">Platforma</div><div class="bar" id="plats"></div>
+<div class="lab">Pula nagród (przybliżona, w zł)</div>
+<div class="rng"><span>Od</span><input type="range" id="pmin" min="0" max="1000" step="50" value="0"><b id="pminv">0 zł</b></div>
+<div class="rng"><span>Do</span><input type="range" id="pmax" min="0" max="1000" step="50" value="1000"><b id="pmaxv">1000 zł</b></div>
+<div class="hint" style="color:var(--mut);font-size:.8rem">Nagrody rzeczowe (np. skiny) nie mają kwoty, więc widać je przy suwaku "Od" ustawionym na 0.</div>
 <div class="list" id="list"></div>
 </main>
 
@@ -87,42 +96,62 @@ async function load(){
   if(!TURNIEJE.length){TURNIEJE=DEMO;document.getElementById("note").style.display="block"}
   draw();
 }
-const KURS={EUR:4.3,PLN:1,USD:4.0}; // do sortowania wg nagrody
+const KURS={EUR:4.3,PLN:1,USD:4.0,GBP:5.0}; // przyblizone kursy, do suwaka i sortowania
+const TRYBY=["1v1","2v2","5v5","Wingman"];
+const LOGA={faceit:"FACEIT",challengermode:"CM",cm:"CM",vieforit:"VIE",fastcup:"FASTCUP"};
 const KOLORY=["#ff6a2b","#2b7bff","#1fae6b","#a855f7","#e5484d","#0ea5b7","#d19a00"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kolor=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return KOLORY[h%KOLORY.length]};
+const plnOf=t=>t.prize?t.prize*(KURS[t.waluta]||1):0;
 let fMode="Wszystkie",fPlat="Wszystkie";
+window.logoBlad=function(img){const p=img.parentElement;p.style.background=p.dataset.kol;p.textContent=p.dataset.txt};
 
 function chips(el,vals,cur,set){
   el.innerHTML=["Wszystkie",...vals].map(v=>`<button class="chip ${v===cur?"on":""}" data-v="${esc(v)}">${esc(v)}</button>`).join("");
   el.querySelectorAll("button").forEach(b=>b.onclick=()=>{set(b.dataset.v);draw()});
 }
-function kiedy(ts){
-  const d=ts-Date.now(),h=d/3600000;
-  if(h<1)return "za chwilę";
-  if(h<24)return `za ${Math.round(h)} godz.`;
-  const days=Math.floor(h/24);
-  return days===1?"jutro":`za ${days} dni`;
+function dataCET(ts){
+  const p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Warsaw",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false,timeZoneName:"short"}).formatToParts(new Date(ts)).map(x=>[x.type,x.value]));
+  return `${p.day}.${p.month} ${p.hour}:${p.minute} ${p.timeZoneName}`;
 }
+function logo(plat){
+  const k=plat.toLowerCase().replace(/\s+/g,"");
+  const txt=LOGA[k]||plat.slice(0,3).toUpperCase();
+  return `<div class="logo" data-kol="${kolor(plat)}" data-txt="${esc(txt)}"><img src="logos/${esc(k)}.png" alt="${esc(plat)}" onerror="logoBlad(this)"></div>`;
+}
+let sliderInit=false;
 function draw(){
   const up=TURNIEJE.filter(t=>t.start>Date.now());
-  chips($("modes"),[...new Set(up.map(t=>t.tryb))].sort(),fMode,v=>fMode=v);
+  chips($("modes"),TRYBY.concat([...new Set(up.map(t=>t.tryb))].filter(x=>!TRYBY.includes(x))),fMode,v=>fMode=v);
   chips($("plats"),[...new Set(up.map(t=>t.platforma))].sort(),fPlat,v=>fPlat=v);
+  // suwaki: zakres od 0 do najwiekszej nagrody (zaokraglone w gore do 50 zl)
+  const top=Math.max(0,...up.map(plnOf));
+  const step=top<500?10:top<2000?50:top<10000?100:500;
+  const maxP=Math.max(step,Math.ceil(top/step)*step);
+  for(const id of ["pmin","pmax"]){$(id).step=step;$(id).max=maxP}
+  if(!sliderInit){$("pmax").value=maxP;sliderInit=true}
+  let lo=+$("pmin").value,hi=+$("pmax").value;
+  if(lo>hi){[lo,hi]=[hi,lo]}
+  $("pminv").textContent=lo.toLocaleString("pl-PL")+" zł";
+  $("pmaxv").textContent=(hi>=maxP?"bez limitu":hi.toLocaleString("pl-PL")+" zł");
   const q=$("q").value.trim().toLowerCase();
-  let l=up.filter(t=>(fMode==="Wszystkie"||t.tryb===fMode)&&(fPlat==="Wszystkie"||t.platforma===fPlat)&&(!q||(t.nazwa+" "+t.organizator+" "+t.platforma).toLowerCase().includes(q)));
-  l.sort($("sort").value==="prize"?(a,b)=>b.prize*(KURS[b.waluta]||1)-a.prize*(KURS[a.waluta]||1):(a,b)=>a.start-b.start);
+  let l=up.filter(t=>(fMode==="Wszystkie"||t.tryb===fMode)&&(fPlat==="Wszystkie"||t.platforma===fPlat)
+    &&(!q||(t.nazwa+" "+t.organizator+" "+t.platforma).toLowerCase().includes(q))
+    &&(t.prize?(plnOf(t)>=lo&&(hi>=maxP||plnOf(t)<=hi)):lo===0));
+  l.sort($("sort").value==="prize"?(a,b)=>plnOf(b)-plnOf(a):(a,b)=>a.start-b.start);
   $("list").innerHTML=l.length?l.map(t=>{
-    const dt=new Date(t.start).toLocaleString("pl-PL",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+    const org=t.organizator&&t.organizator.toLowerCase()!==t.platforma.toLowerCase()?" · "+esc(t.organizator):"";
+    const nagroda=t.prize?`<div class="prize">${t.prize.toLocaleString("pl-PL")} ${esc(t.waluta)}</div>`
+      :`<div class="prize" style="font-size:.95rem">${esc(t.rzeczowa||"nagroda: sprawdź")}</div>`;
     return `<a class="t" href="${esc(t.url)}" target="_blank" rel="noopener">
-      <div class="logo" style="background:${kolor(t.platforma)}">${esc(t.platforma.slice(0,2).toUpperCase())}</div>
+      ${logo(t.platforma)}
       <div><p class="name">${esc(t.nazwa)}</p>
-        <div class="meta">${esc(t.platforma)} · ${esc(t.organizator)}</div>
-        <div class="tags"><span class="tag mode">${esc(t.tryb)}</span>${t.reczny?'<span class="tag">dodane ręcznie</span>':""}</div></div>
-      <div class="right"><div class="prize">${t.prize?t.prize.toLocaleString("pl-PL")+" "+esc(t.waluta):"nagroda: sprawdź"}</div>
-        <div class="when">${esc(dt)} · ${kiedy(t.start)}</div></div></a>`}).join(""):'<div class="empty">Brak turniejów dla tych filtrów.</div>';
+        <div class="meta">${esc(t.platforma)}${org}</div>
+        <div class="tags"><span class="tag mode">${esc(t.tryb)}</span>${!t.prize&&t.rzeczowa?'<span class="tag item">nagroda rzeczowa</span>':""}${t.reczny?'<span class="tag">dodane ręcznie</span>':""}</div></div>
+      <div class="right">${nagroda}<div class="when">${esc(dataCET(t.start))}</div></div></a>`}).join(""):'<div class="empty">Brak turniejów dla tych filtrów.</div>';
 }
-$("q").oninput=draw;$("sort").onchange=draw;load();
+$("q").oninput=draw;$("sort").onchange=draw;$("pmin").oninput=draw;$("pmax").oninput=draw;load();
 </script>
 </body>
 </html>

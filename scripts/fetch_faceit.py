@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """Pobiera nadchodzace turnieje CS2 z FACEIT i zapisuje je do tournaments.json.
-Klucz API jest w zmiennej srodowiskowej FACEIT_API_KEY (na GitHubie: Secret).
-Jesli plik organizatorzy.txt zawiera nazwy organizatorow (po jednej w linii),
-pobiera tylko ich turnieje. Pusty plik = wszystkie nadchodzace turnieje CS2.
+Zostawia TYLKO turnieje, w ktorych jest cos do wygrania poza punktami FACEIT
+(gotowka albo nagroda rzeczowa, np. skiny).
+Klucz API: zmienna srodowiskowa FACEIT_API_KEY (na GitHubie: Secret).
+Plik organizatorzy.txt (opcjonalnie): nazwy organizatorow, po jednej w linii.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 
 BASE = "https://open.faceit.com/data/v4"
 KEY = os.environ.get("FACEIT_API_KEY", "").strip()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_org_cache = {}
+
+POINTS = re.compile(r"\d[\d\s.,]*\s*(?:FP|faceit\s*points?|CSCL|points?|pts)\b|\b(?:FP|faceit\s*points?)\b", re.I)
+MONEY = re.compile(r"([€$£])\s?(\d[\d\s.,]*)|(\d[\d\s.,]*)\s?(EUR|USD|PLN|zł|€|\$)", re.I)
+ITEM = re.compile(r"\b(skins?|skiny|case|cases|knife|karambit|bayonet|gloves?|awp|ak-?47|m4a[14]|deagle|desert eagle|glock|usp|sticker|souvenir|steam|gift ?card|voucher|keys?|cash|gotówk\w*)\b", re.I)
 
 
 def api(path, params=None):
@@ -20,38 +26,62 @@ def api(path, params=None):
 
 def mode_of(name):
     n = (name or "").lower()
+    if "wingman" in n: return "Wingman"
     if re.search(r"\b1\s?v\s?1\b|\bduel|\baim\b", n): return "1v1"
-    if re.search(r"\b2\s?v\s?2\b|wingman", n): return "2v2"
-    if re.search(r"\b3\s?v\s?3\b", n): return "3v3"
+    if re.search(r"\b2\s?v\s?2\b|\bduo\b", n): return "2v2"
     return "5v5"
 
 
-def prize_of(text):
-    """Probuje wyczytac nagrode z opisu, np. '$1,000' albo '500 EUR'. Brak = None."""
-    m = re.search(r"([€$£])\s?([\d][\d\s.,]*)|([\d][\d\s.,]*)\s?(EUR|USD|PLN|zł|€|\$)", text or "", re.I)
-    if not m: return None, ""
-    num = (m.group(2) or m.group(3) or "").strip().replace(" ", "")
-    cur = (m.group(1) or m.group(4) or "").upper()
-    cur = {"€": "EUR", "$": "USD", "£": "GBP", "ZŁ": "PLN"}.get(cur, cur)
-    num = re.sub(r"[.,](?=\d{3}\b)", "", num).replace(",", ".")
-    try: return float(num), cur
-    except ValueError: return None, ""
+def prize_info(name, desc):
+    """Zwraca (kwota, waluta, opis_rzeczowej). Punkty FACEIT sie nie licza."""
+    text = POINTS.sub(" ", (name or "") + " | " + (desc or ""))
+    m = MONEY.search(text)
+    amount, cur = None, ""
+    if m:
+        num = (m.group(2) or m.group(3) or "").strip().replace(" ", "")
+        c = (m.group(1) or m.group(4) or "").upper()
+        cur = {"€": "EUR", "$": "USD", "£": "GBP", "ZŁ": "PLN"}.get(c, c)
+        num = re.sub(r"[.,](?=\d{3}\b)", "", num).replace(",", ".")
+        try:
+            amount = float(num)
+            if amount <= 0: amount = None
+        except ValueError:
+            amount = None
+    item = ""
+    if amount is None:
+        for seg in re.split(r"[|\n.]", POINTS.sub(" ", (name or "")) + "|" + POINTS.sub(" ", desc or "")):
+            if ITEM.search(seg):
+                item = re.sub(r"\s+", " ", seg).strip(" -:*#_")[:70]
+                break
+    return amount, cur, item
+
+
+def org_name(it):
+    n = (it.get("organizer_data") or {}).get("name")
+    if n: return n
+    oid = it.get("organizer_id")
+    if not oid: return ""
+    if oid not in _org_cache:
+        try: _org_cache[oid] = api(f"/organizers/{oid}").get("name", "")
+        except Exception: _org_cache[oid] = ""
+        time.sleep(0.2)
+    return _org_cache[oid]
 
 
 def convert(it):
     start = it.get("championship_start")
     if not start: return None
-    url = (it.get("faceit_url") or "").replace("{lang}", "en")
-    prize, cur = prize_of((it.get("name") or "") + " " + (it.get("description") or ""))
-    org = (it.get("organizer_data") or {}).get("name") or "FACEIT"
-    return {"nazwa": it.get("name", "?"), "platforma": "FACEIT", "organizator": org,
-            "tryb": mode_of(it.get("name")), "prize": prize, "waluta": cur,
-            "start": start, "url": url}
+    amount, cur, item = prize_info(it.get("name"), it.get("description"))
+    if amount is None and not item:
+        return None  # same punkty FACEIT albo brak nagrody
+    return {"nazwa": it.get("name", "?"), "platforma": "FACEIT", "organizator": org_name(it),
+            "tryb": mode_of(it.get("name")), "prize": amount, "waluta": cur, "rzeczowa": item,
+            "start": start, "url": (it.get("faceit_url") or "").replace("{lang}", "en")}
 
 
 def upcoming_all():
     out, offset = [], 0
-    for _ in range(15):  # max 150 turniejow
+    for _ in range(15):
         d = api("/championships", {"game": "cs2", "type": "upcoming", "offset": offset, "limit": 10})
         items = d.get("items") or []
         out += items
@@ -65,8 +95,7 @@ def upcoming_of_organizers(names):
     out = []
     for n in names:
         try:
-            org = api("/organizers", {"name": n})
-            oid = org.get("organizer_id")
+            oid = api("/organizers", {"name": n}).get("organizer_id")
             if not oid: continue
             d = api(f"/organizers/{oid}/championships", {"limit": 100, "sort": "-createdAt"})
             for it in d.get("items") or []:
@@ -86,15 +115,17 @@ def main():
         names = [l.strip() for l in open(p, encoding="utf-8") if l.strip() and not l.startswith("#")]
     items = upcoming_of_organizers(names) if names else upcoming_all()
     now_ms = time.time() * 1000
-    res, seen = [], set()
+    res, seen, skipped = [], set(), 0
     for it in items:
+        if (it.get("championship_start") or 0) <= now_ms: continue
         t = convert(it)
-        if t and t["start"] > now_ms and t["url"] not in seen:
+        if not t: skipped += 1; continue
+        if t["url"] not in seen:
             seen.add(t["url"]); res.append(t)
     res.sort(key=lambda x: x["start"])
     with open(os.path.join(ROOT, "tournaments.json"), "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
-    print(f"Zapisano {len(res)} turniejow")
+    print(f"Zapisano {len(res)} turniejow, pominieto {skipped} (tylko punkty FACEIT albo brak nagrody)")
 
 
 if __name__ == "__main__":
