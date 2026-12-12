@@ -1,115 +1,5 @@
 [
  {
-  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win HUNTSMAN WEAPON CASE",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Win HUNTSMAN WEAPON CASE",
-  "start": 1797105000000,
-  "url": "https://www.faceit.com/en/championship/2bd807ab-877c-403d-bfe8-e8565ef4dba8/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797105600000,
-  "url": "https://www.faceit.com/en/championship/d60bb98d-5efb-4360-b8f8-ecf17157fd0e/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1797107400000,
-  "url": "https://www.faceit.com/en/championship/b9621a20-16d8-463a-80f4-7054af59fb3d/"
- },
- {
-  "nazwa": "Hotspawn Community | SA | 2v2 Aim - 20 USD",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797109200000,
-  "url": "https://www.faceit.com/en/championship/bff2c15a-44dd-4247-87a5-5031c79d05cd/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797109200000,
-  "url": "https://www.faceit.com/en/championship/ffd1e73d-ec33-4a43-9195-06d8cf7c726b/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797110100000,
-  "url": "https://www.faceit.com/en/championship/5e21af8e-4c8a-4952-9ca1-332a3a19a7dc/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1797111000000,
-  "url": "https://www.faceit.com/en/championship/c8996abe-d1e2-4855-9726-d86cc379072d/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1797112800000,
-  "url": "https://www.faceit.com/en/championship/66b8e5d8-51df-4ad6-b82a-a2701b4cd0cf/"
- },
- {
-  "nazwa": "Hotspawn Community | SA | 5v5 Diario - 50 USD",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "5v5",
-  "prize": 50.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797112800000,
-  "url": "https://www.faceit.com/en/championship/baad126f-684e-48e9-89bb-7c321ce8fe6c/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797114600000,
-  "url": "https://www.faceit.com/en/championship/00eb73f2-d449-41b9-a6d3-fbd0eafe2dbd/"
- },
- {
   "nazwa": "Hotspawn Community | SA | 1v1 Aim - 10 USD",
   "platforma": "FACEIT",
   "organizator": "Hotspawn Community",
@@ -438,5 +328,71 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
   "start": 1797213600000,
   "url": "https://www.faceit.com/en/championship/584a5b27-9a00-496f-963b-44a353c314d8/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797224400000,
+  "url": "https://www.faceit.com/en/championship/9ec9b423-3984-4e5a-ad68-60b51045dd24/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797235200000,
+  "url": "https://www.faceit.com/en/championship/0a7864d8-ba03-4738-9871-ab0d482b77f5/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797246000000,
+  "url": "https://www.faceit.com/en/championship/83b67340-903c-4344-9ed1-1112980e5cd3/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1797256800000,
+  "url": "https://www.faceit.com/en/championship/eb834ca7-a34f-4706-9707-e218a99669ce/"
+ },
+ {
+  "nazwa": "PROSPECTS SHOWDOWN X CSMONEY | Open Qualifier 1",
+  "platforma": "FACEIT",
+  "organizator": "Nemiga Gaming",
+  "tryb": "5v5",
+  "prize": 250.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797260400000,
+  "url": "https://www.faceit.com/en/championship/415dfa68-cf3e-4734-b2ab-ad4407b41010/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797264000000,
+  "url": "https://www.faceit.com/en/championship/66db7c23-ef41-480c-a070-925423a2df67/"
  }
 ]
