@@ -223,7 +223,7 @@
   "nazwa": "Hotspawn Community | SA | 2v2 Aim - 20 USD",
   "platforma": "FACEIT",
   "organizator": "Hotspawn Community",
-  "tryb": "1v1",
+  "tryb": "Wingman",
   "prize": 20.0,
   "waluta": "USD",
   "rzeczowa": "",
@@ -396,28 +396,6 @@
   "url": "https://www.faceit.com/en/championship/f5c56754-e25e-4c4f-98a6-3fc78557d5e7/"
  },
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Find the cheapest skins on https://skinscanner",
-  "start": 1797120000000,
-  "url": "https://www.faceit.com/en/championship/6285302a-fa6a-457d-8e8f-72d522a8b124/"
- },
- {
-  "nazwa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
-  "platforma": "FACEIT",
-  "organizator": "FACEIT",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
-  "start": 1797120000000,
-  "url": "https://www.faceit.com/en/championship/cee83d70-7b61-4d98-8bc7-fcaf1b8d0b3d/"
- },
- {
   "nazwa": "Hotspawn Community | SA | 2v2 Aim - 10 USD",
   "platforma": "FACEIT",
   "organizator": "Hotspawn Community",
@@ -429,17 +407,6 @@
   "url": "https://www.faceit.com/en/championship/d8a6415e-6690-4af6-b81c-2fe736089cdc/"
  },
  {
-  "nazwa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
-  "platforma": "FACEIT",
-  "organizator": "FACEIT",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
-  "start": 1797120000000,
-  "url": "https://www.faceit.com/en/championship/dbfa3311-b653-42a1-9879-0c00c5180ba6/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -449,39 +416,6 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
   "start": 1797127200000,
   "url": "https://www.faceit.com/en/championship/0de78c71-da63-49ad-bc25-41bf51cc5055/"
- },
- {
-  "nazwa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
-  "platforma": "FACEIT",
-  "organizator": "FACEIT",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
-  "start": 1797127200000,
-  "url": "https://www.faceit.com/en/championship/bfe3a416-56e9-4ade-b3b6-1da4e8d6edff/"
- },
- {
-  "nazwa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
-  "platforma": "FACEIT",
-  "organizator": "FACEIT",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
-  "start": 1797127200000,
-  "url": "https://www.faceit.com/en/championship/cde6eb42-7fc6-4c9e-b1a6-f60ac5af77ef/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Find the cheapest skins on https://skinscanner",
-  "start": 1797138000000,
-  "url": "https://www.faceit.com/en/championship/00eb55e7-8ca0-484e-862f-39b72c0138bb/"
  },
  {
   "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
@@ -517,17 +451,6 @@
   "url": "https://www.faceit.com/en/championship/26c926b9-8183-4dd3-b29b-0f8ea9918143/"
  },
  {
-  "nazwa": "Christmas Cup by StreamCast Open Qualifier 4",
-  "platforma": "FACEIT",
-  "organizator": "StreamCast",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "com/document/d/1lc3REqysbnTyrVY6FlccNOAiAnu76hZ5xq7IUYmVKwY/edit?usp=d",
-  "start": 1797163200000,
-  "url": "https://www.faceit.com/en/championship/676c5d5b-164d-4abc-8dff-f5280e2bc699/"
- },
- {
   "nazwa": "JamSkins | 1x1 (WIN SKINS)",
   "platforma": "FACEIT",
   "organizator": "JAMSkins",
@@ -537,17 +460,6 @@
   "rzeczowa": "",
   "start": 1797166800000,
   "url": "https://www.faceit.com/en/championship/c363e9f7-0c5f-442f-9d93-1347f3ca4c35/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Find the cheapest skins on https://skinscanner",
-  "start": 1797166800000,
-  "url": "https://www.faceit.com/en/championship/c80da471-d1c0-434f-930f-57e999a04a27/"
  },
  {
   "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win AK47 CASE",
@@ -594,28 +506,6 @@
   "url": "https://www.faceit.com/en/championship/22e86287-2009-4470-ae07-c35e86ae63be/"
  },
  {
-  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Find the cheapest skins on https://skinscanner",
-  "start": 1797174000000,
-  "url": "https://www.faceit.com/en/championship/d70d0d44-9c57-42cd-97d6-9071389c77a6/"
- },
- {
-  "nazwa": "DECEMBER TWIN STRIKE BY BONYAJKE",
-  "platforma": "FACEIT",
-  "organizator": "bonyAjkE",
-  "tryb": "5v5",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "🥇 1 место — AK-47",
-  "start": 1797174300000,
-  "url": "https://www.faceit.com/en/championship/f1e534d5-1e24-4586-a1bb-4eaa0492a8df/"
- },
- {
   "nazwa": "JamSkins | 2x2 Wingman (WIN SKINS)",
   "platforma": "FACEIT",
   "organizator": "JAMSkins",
@@ -647,17 +537,6 @@
   "rzeczowa": "",
   "start": 1797177600000,
   "url": "https://www.faceit.com/en/championship/b8fba73d-1dde-47cb-9483-299fcbb2e6c4/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Find the cheapest skins on https://skinscanner",
-  "start": 1797181200000,
-  "url": "https://www.faceit.com/en/championship/2c9ce7e4-fb1b-40a4-9e27-775b53f1ef49/"
  },
  {
   "nazwa": "FEL 2v2 Cup 2x Buttplugs | Lore (Double 0 Float)",
