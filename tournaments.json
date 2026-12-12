@@ -1,1 +1,1302 @@
-[]
+[
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win AK47 CASE",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797083400000,
+  "url": "https://www.faceit.com/en/championship/f5990afc-60d3-4a02-afb5-a8d60fae4cc9/"
+ },
+ {
+  "nazwa": "Late Night Ancient",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797084000000,
+  "url": "https://www.faceit.com/en/championship/0dc960b4-86f3-43e0-a720-3b49a24c81fd/"
+ },
+ {
+  "nazwa": "XPrime | 2v2 - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797084000000,
+  "url": "https://www.faceit.com/en/championship/31038a34-6911-4816-89de-52d16647eba4/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797084000000,
+  "url": "https://www.faceit.com/en/championship/92dec0b2-c20c-432f-a984-6a04eced291c/"
+ },
+ {
+  "nazwa": "Aim Pistol - MENA Only",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797084000000,
+  "url": "https://www.faceit.com/en/championship/ea2a5c30-1e61-4d6b-bd5a-4e1f01131349/"
+ },
+ {
+  "nazwa": "XPrime | AIM - Season 4 | Prize: 100 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 100.0,
+  "waluta": "USD",
+  "start": 1797087600000,
+  "url": "https://www.faceit.com/en/championship/4362e4bc-5209-4f24-a262-801a4399e243/"
+ },
+ {
+  "nazwa": "CSCL x SKINRAVE - 1v1 DECEMBER DAILY SERIES | 175 FP & 175 CSCL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797087600000,
+  "url": "https://www.faceit.com/en/championship/935bcf0f-9897-4ae3-ae29-2888120fa299/"
+ },
+ {
+  "nazwa": "LBH winter",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797087600000,
+  "url": "https://www.faceit.com/en/championship/b12cd886-25c7-41d0-963a-0fcc6a7a77e2/"
+ },
+ {
+  "nazwa": "Premium - Duel HS only - Skill 4-7 - PrizePool 19k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/3b0d00c5-cae8-4d09-b2ec-a80c0f3a1aab/"
+ },
+ {
+  "nazwa": "XPrime | Wingman - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/4fca146e-5b35-4324-a0c5-e38b775b3f91/"
+ },
+ {
+  "nazwa": "TURNIEJ MISSCLICK (KWALIFIKACJE)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/8489e030-fe5c-4c31-b912-58ef9dc137d2/"
+ },
+ {
+  "nazwa": "ROPL x SkinClub | 5v5 WarNight | 250USD PRIZEPOOL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": 250.0,
+  "waluta": "USD",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/84b03f95-da0b-4be6-97f5-2c29ba5f150c/"
+ },
+ {
+  "nazwa": "JamSkins | 2x2 Aim (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 183.0,
+  "waluta": "USD",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/993ceb4b-782d-4f86-b107-2edec00da234/"
+ },
+ {
+  "nazwa": "Premium - Duel HS only - Skill 1-3 - PrizePool 16k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/c28810cb-9c63-4927-bd4f-e40f9a5e0e72/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 2v2 Aim",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/d847ef01-3530-4411-9057-5c64b5756f73/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/f3cd76fc-cfc1-4b48-bd83-e37f849dfe03/"
+ },
+ {
+  "nazwa": "Premium - Duel HS only - Skill 8-10 - PrizePool 20k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797091200000,
+  "url": "https://www.faceit.com/en/championship/ff4d82b7-3b55-4a47-8949-e2a04055496e/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797093000000,
+  "url": "https://www.faceit.com/en/championship/eb58c866-8e42-4283-8fd6-ec97c78affe5/"
+ },
+ {
+  "nazwa": "CSCL x SKINRAVE - 2v2 DECEMBER DAILY SERIES | 500 FP & 500 CSCL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/17ec0351-78ba-4aab-9268-f6a3ea81614b/"
+ },
+ {
+  "nazwa": "XPrime | 2v2 - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/220ffe34-e1da-4061-a98b-33dae6b71d36/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 5v5 Diario",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/403620a8-6873-4f1c-b7af-8c1342ad1570/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/612a9815-ad58-46f9-ab88-e70240320b43/"
+ },
+ {
+  "nazwa": "Hungarian League LAN CUP 1",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/734bf5a5-6e9a-46a5-bb0b-98e0190573d7/"
+ },
+ {
+  "nazwa": "2vs2 - Wingmate | xoxo NERDSNETWORK - Brought To You For Enjoy",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/9eb7f794-a8f3-455d-831c-61f3b83b4bb8/"
+ },
+ {
+  "nazwa": "YODA SERIES I",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": 1500.0,
+  "waluta": "EUR",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/a0cf571f-e76e-4155-acf7-8a1124678327/"
+ },
+ {
+  "nazwa": "IGRALNYA Wingman Cup",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797094800000,
+  "url": "https://www.faceit.com/en/championship/b271d806-74cf-4afc-89d3-063ab5838bf0/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797096600000,
+  "url": "https://www.faceit.com/en/championship/fba91269-8f56-43fc-b56c-914c62fa0b62/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797098400000,
+  "url": "https://www.faceit.com/en/championship/45565f1a-946a-46ee-8701-3ea57ec1913a/"
+ },
+ {
+  "nazwa": "Premium Amateur Series - Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797098400000,
+  "url": "https://www.faceit.com/en/championship/6179cff3-5f98-40e0-a9db-b9852df6adbc/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 2v2 Wingman",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797098400000,
+  "url": "https://www.faceit.com/en/championship/81db8498-032b-49a2-9e1a-140998c4d069/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797098400000,
+  "url": "https://www.faceit.com/en/championship/822444ff-400d-4588-b39c-430539814481/"
+ },
+ {
+  "nazwa": "XPrime | AIM - Season 4 | Prize: 100 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 100.0,
+  "waluta": "USD",
+  "start": 1797098400000,
+  "url": "https://www.faceit.com/en/championship/91b93805-6d3f-445b-98a1-226a47d3f022/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797099300000,
+  "url": "https://www.faceit.com/en/championship/6caee388-5d74-4305-a979-0ce2421cf99d/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797100200000,
+  "url": "https://www.faceit.com/en/championship/b71be173-a9ae-44f1-b816-6f5e80352309/"
+ },
+ {
+  "nazwa": "RCL 1x1",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797100200000,
+  "url": "https://www.faceit.com/en/championship/be5e5018-a751-4a74-96a2-c331015b1e21/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/0c055052-68b1-496a-8c43-45a7fc43ae08/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 2v2 Aim - 20 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "USD",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/141803a6-50c6-4df2-80e4-0a6961759c20/"
+ },
+ {
+  "nazwa": "Normal Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/29b719d8-a1e6-4de2-a4e7-56c8f91e6fea/"
+ },
+ {
+  "nazwa": "Normal Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/33615c22-4caf-49b6-8de2-1b4f11431190/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/78464238-2347-408d-a6f6-61021ad36d5c/"
+ },
+ {
+  "nazwa": "CSCL x SKINRAVE - 5v5 DECEMBER DAILY SERIES | 1500 FP & 1500 CSCL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/894ee1ce-8f2a-4b52-9cf3-467f53c99766/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [1x1]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102000000,
+  "url": "https://www.faceit.com/en/championship/cb9e4396-df1a-4929-a433-90331b604d9c/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797102900000,
+  "url": "https://www.faceit.com/en/championship/a842ff24-a13e-4357-91f3-483491205f17/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797103800000,
+  "url": "https://www.faceit.com/en/championship/d1208c7d-1e5c-45a5-bf19-5d7dfe7a944d/"
+ },
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win HUNTSMAN WEAPON CASE",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105000000,
+  "url": "https://www.faceit.com/en/championship/2bd807ab-877c-403d-bfe8-e8565ef4dba8/"
+ },
+ {
+  "nazwa": "Premium - Pistol Only - Skill 4-7 - PrizePool 19k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/47f7f685-7575-4ff1-85e4-26e9edb78818/"
+ },
+ {
+  "nazwa": "Premium - Pistol Only - Skill 1-3 - PrizePool 16k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/77ba898b-485e-4839-9a7f-940ff6c60160/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [2x2]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/c9402ee6-8466-4791-804d-3f1301e48f18/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/d60bb98d-5efb-4360-b8f8-ecf17157fd0e/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 1v1 Aim",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/df715202-c247-4cc8-bb9b-eb6cdb7faa8f/"
+ },
+ {
+  "nazwa": "Premium - Pistol Only - Skill 8-10 - PrizePool 20k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797105600000,
+  "url": "https://www.faceit.com/en/championship/f6797e67-774f-4fe0-95cf-0b85dec8b4cd/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797107400000,
+  "url": "https://www.faceit.com/en/championship/b9621a20-16d8-463a-80f4-7054af59fb3d/"
+ },
+ {
+  "nazwa": "Late Night Ancient",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/117afd2d-56d1-4934-a7a7-e3da5547e1a9/"
+ },
+ {
+  "nazwa": "Late Night Ancient",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/70c0b362-a2f5-4c8c-bc75-d323668f63e9/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [Wingman]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/7ea9fc12-304e-4ee6-aee2-a0f6b06d83c8/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 2v2 Wingman",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/adc0e0b7-9c86-4122-bd69-c61f6aaa76b8/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 2v2 Aim - 20 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "USD",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/bff2c15a-44dd-4247-87a5-5031c79d05cd/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797109200000,
+  "url": "https://www.faceit.com/en/championship/ffd1e73d-ec33-4a43-9195-06d8cf7c726b/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797110100000,
+  "url": "https://www.faceit.com/en/championship/5e21af8e-4c8a-4952-9ca1-332a3a19a7dc/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797111000000,
+  "url": "https://www.faceit.com/en/championship/c8996abe-d1e2-4855-9726-d86cc379072d/"
+ },
+ {
+  "nazwa": "Legacy Cup - Wingman 5",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/0395742d-e102-4869-bd4a-a7f02e038cd7/"
+ },
+ {
+  "nazwa": "Premium - Competitive 1v1 - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/57b8860c-ad10-4d29-ae18-1324e4706923/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/66b8e5d8-51df-4ad6-b82a-a2701b4cd0cf/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 5v5 Diario - 50 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": 50.0,
+  "waluta": "USD",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/baad126f-684e-48e9-89bb-7c321ce8fe6c/"
+ },
+ {
+  "nazwa": "Premium - Competitive 1v1 - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/bbfeaa56-f2e4-4d6d-862b-935621b1ec9a/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [1x1]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797112800000,
+  "url": "https://www.faceit.com/en/championship/f76fd077-df00-405d-9bbc-b57a473b72ba/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797114600000,
+  "url": "https://www.faceit.com/en/championship/00eb73f2-d449-41b9-a6d3-fbd0eafe2dbd/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [2x2]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797116400000,
+  "url": "https://www.faceit.com/en/championship/008e78ab-2918-4148-98f0-4fcfc0f52469/"
+ },
+ {
+  "nazwa": "Normal Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797116400000,
+  "url": "https://www.faceit.com/en/championship/28bb5251-5f2a-425e-b28e-f5115763e766/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 1v1 Aim - 10 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 10.0,
+  "waluta": "USD",
+  "start": 1797116400000,
+  "url": "https://www.faceit.com/en/championship/bfc29d1c-5628-4394-a5d0-13c62206b643/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797116400000,
+  "url": "https://www.faceit.com/en/championship/cf1a10a3-68a2-43b9-8cba-2a0b69c40617/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797118200000,
+  "url": "https://www.faceit.com/en/championship/f5c56754-e25e-4c4f-98a6-3fc78557d5e7/"
+ },
+ {
+  "nazwa": "Premium - Competitive 1v1 - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/5a238e09-ebc0-4cfe-bd72-8a62b9ebcf04/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/6285302a-fa6a-457d-8e8f-72d522a8b124/"
+ },
+ {
+  "nazwa": "Premium - Competitive 1v1 - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/b9c93604-1237-4923-92a2-d78a1286c34d/"
+ },
+ {
+  "nazwa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/cee83d70-7b61-4d98-8bc7-fcaf1b8d0b3d/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 2v2 Aim - 10 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 10.0,
+  "waluta": "USD",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/d8a6415e-6690-4af6-b81c-2fe736089cdc/"
+ },
+ {
+  "nazwa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797120000000,
+  "url": "https://www.faceit.com/en/championship/dbfa3311-b653-42a1-9879-0c00c5180ba6/"
+ },
+ {
+  "nazwa": "Normal Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797123600000,
+  "url": "https://www.faceit.com/en/championship/c7b030ae-6167-48d7-9bfa-6cf72dbe5033/"
+ },
+ {
+  "nazwa": "Late Night Ancient",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797123600000,
+  "url": "https://www.faceit.com/en/championship/f50742a6-5a9a-45cf-92d6-b0f28b4ac4f6/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797127200000,
+  "url": "https://www.faceit.com/en/championship/0de78c71-da63-49ad-bc25-41bf51cc5055/"
+ },
+ {
+  "nazwa": "Premium - AWP Only - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797127200000,
+  "url": "https://www.faceit.com/en/championship/bfe3a416-56e9-4ade-b3b6-1da4e8d6edff/"
+ },
+ {
+  "nazwa": "Premium - AWP Only - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797127200000,
+  "url": "https://www.faceit.com/en/championship/cde6eb42-7fc6-4c9e-b1a6-f60ac5af77ef/"
+ },
+ {
+  "nazwa": "Late Night Ancient",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797130800000,
+  "url": "https://www.faceit.com/en/championship/210c8a68-9c53-4768-b623-f85aafd969da/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797138000000,
+  "url": "https://www.faceit.com/en/championship/00eb55e7-8ca0-484e-862f-39b72c0138bb/"
+ },
+ {
+  "nazwa": "RCL 1x1",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797145200000,
+  "url": "https://www.faceit.com/en/championship/77a068e4-241e-4aad-b07b-338b2e966316/"
+ },
+ {
+  "nazwa": "Aim Duel",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797145200000,
+  "url": "https://www.faceit.com/en/championship/b9f4a610-1fb7-4b1b-8920-8742f18efa91/"
+ },
+ {
+  "nazwa": "Premium - AIM Duel - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797148800000,
+  "url": "https://www.faceit.com/en/championship/663f6037-f42e-421e-8ea4-428325e81e01/"
+ },
+ {
+  "nazwa": "Premium - AIM Duel - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797148800000,
+  "url": "https://www.faceit.com/en/championship/87e6e5ce-40f3-4812-b501-b94c21df57fa/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797152400000,
+  "url": "https://www.faceit.com/en/championship/c9f0efbf-2199-4f61-9c00-be154aee974c/"
+ },
+ {
+  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win AWP | Pit Viper",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797155400000,
+  "url": "https://www.faceit.com/en/championship/a50ac748-c52e-41ae-a24d-a49bd6967cf9/"
+ },
+ {
+  "nazwa": "Premium - AIM Duel - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797159600000,
+  "url": "https://www.faceit.com/en/championship/749813a4-94b4-4d4f-bb5e-c5a4ac3cea03/"
+ },
+ {
+  "nazwa": "Premium - AIM Duel - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797159600000,
+  "url": "https://www.faceit.com/en/championship/a9d40d38-3e62-41a8-80ec-4561c6c0fdcd/"
+ },
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win 5USD BALANCE",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 5.0,
+  "waluta": "USD",
+  "start": 1797162600000,
+  "url": "https://www.faceit.com/en/championship/26c926b9-8183-4dd3-b29b-0f8ea9918143/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [1x1]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797163200000,
+  "url": "https://www.faceit.com/en/championship/2e550850-bcea-433c-bf13-110ea4f3650c/"
+ },
+ {
+  "nazwa": "IMBA CUP",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797163200000,
+  "url": "https://www.faceit.com/en/championship/448468f0-c66a-4e99-b1f6-a7fa79e32bdb/"
+ },
+ {
+  "nazwa": "Christmas Cup by StreamCast Open Qualifier 4",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797163200000,
+  "url": "https://www.faceit.com/en/championship/676c5d5b-164d-4abc-8dff-f5280e2bc699/"
+ },
+ {
+  "nazwa": "Normal Competitive",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797163200000,
+  "url": "https://www.faceit.com/en/championship/9bc48743-c899-45da-b2ca-8aaa816d0b6c/"
+ },
+ {
+  "nazwa": "XPrime | Daily Cup [2x2]",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797166800000,
+  "url": "https://www.faceit.com/en/championship/009353fd-2662-48cf-aed9-99bbf8760f18/"
+ },
+ {
+  "nazwa": "Premium - Pistol Only - Skill 6-10 - PrizePool 9k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797166800000,
+  "url": "https://www.faceit.com/en/championship/06f5c012-aeb0-4e32-887b-4c4c6799b328/"
+ },
+ {
+  "nazwa": "Premium - Pistol Only - Skill 1-5 - PrizePool 8k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797166800000,
+  "url": "https://www.faceit.com/en/championship/98b4bdd8-9370-4641-b261-48a718350668/"
+ },
+ {
+  "nazwa": "JamSkins | 1x1 (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": 183.0,
+  "waluta": "USD",
+  "start": 1797166800000,
+  "url": "https://www.faceit.com/en/championship/c363e9f7-0c5f-442f-9d93-1347f3ca4c35/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797166800000,
+  "url": "https://www.faceit.com/en/championship/c80da471-d1c0-434f-930f-57e999a04a27/"
+ },
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win AK47 CASE",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797169800000,
+  "url": "https://www.faceit.com/en/championship/e6996415-b9e5-40ab-853d-51b778775958/"
+ },
+ {
+  "nazwa": "Late Night Cache",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797170400000,
+  "url": "https://www.faceit.com/en/championship/27b11a32-76c3-46fa-bf0b-ac386bea1209/"
+ },
+ {
+  "nazwa": "XPrime | AIM - Season 4 | Prize: 100 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 100.0,
+  "waluta": "USD",
+  "start": 1797170400000,
+  "url": "https://www.faceit.com/en/championship/2955e19c-1111-4972-96e1-421d873356d3/"
+ },
+ {
+  "nazwa": "Aim Duel - MENA Only",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797170400000,
+  "url": "https://www.faceit.com/en/championship/9789e7f0-18c5-450f-8a42-88c0841d6311/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797172200000,
+  "url": "https://www.faceit.com/en/championship/3fb07b00-a9db-4f05-8a02-6ea2aa7bc8cb/"
+ },
+ {
+  "nazwa": "XPrime | 2v2 - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797174000000,
+  "url": "https://www.faceit.com/en/championship/22e86287-2009-4470-ae07-c35e86ae63be/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797174000000,
+  "url": "https://www.faceit.com/en/championship/d70d0d44-9c57-42cd-97d6-9071389c77a6/"
+ },
+ {
+  "nazwa": "CSCL x SKINRAVE - 1v1 DECEMBER DAILY SERIES | 175 FP & 175 CSCL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797174000000,
+  "url": "https://www.faceit.com/en/championship/e232f8ee-232b-4840-849a-06db2427812b/"
+ },
+ {
+  "nazwa": "DECEMBER TWIN STRIKE BY BONYAJKE",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797174300000,
+  "url": "https://www.faceit.com/en/championship/f1e534d5-1e24-4586-a1bb-4eaa0492a8df/"
+ },
+ {
+  "nazwa": "JamSkins | 2x2 Wingman (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 183.0,
+  "waluta": "USD",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/05feb867-206b-4354-b28e-783252541791/"
+ },
+ {
+  "nazwa": "Premium - Aim Duel - Skill 1-3 - PrizePool 16k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/1f72d513-8590-4b95-9d28-7b88d947b69e/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/6c7d6fc8-b415-4469-a020-8f72518cb69a/"
+ },
+ {
+  "nazwa": "XPrime | Wingman - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/b8fba73d-1dde-47cb-9483-299fcbb2e6c4/"
+ },
+ {
+  "nazwa": "Premium - Aim Duel - Skill 4-7 - PrizePool 19k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/c87f2230-452b-4aa9-ab76-fdda371ca18b/"
+ },
+ {
+  "nazwa": "Premium - Aim Duel - Skill 8-10 - PrizePool 20k",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/d8637667-fcf9-4db5-bfd1-dc83e7c97905/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 2v2 Aim",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797177600000,
+  "url": "https://www.faceit.com/en/championship/f264ed32-f866-4e47-8ef2-4682385d204b/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797181200000,
+  "url": "https://www.faceit.com/en/championship/2c9ce7e4-fb1b-40a4-9e27-775b53f1ef49/"
+ },
+ {
+  "nazwa": "CSCL x SKINRAVE - 2v2 DECEMBER DAILY SERIES | 500 FP & 500 CSCL",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "start": 1797181200000,
+  "url": "https://www.faceit.com/en/championship/3e44b6d0-e2cb-468b-b2bb-5782c1a775af/"
+ },
+ {
+  "nazwa": "FEL 2v2 Cup 2x Buttplugs | Lore (Double 0 Float)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "start": 1797181200000,
+  "url": "https://www.faceit.com/en/championship/c0dbfb25-ea7c-4b50-9f31-bc6dd589b3bf/"
+ },
+ {
+  "nazwa": "XPrime | Wingman - Season 4 | Prize: 200 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "2v2",
+  "prize": 200.0,
+  "waluta": "USD",
+  "start": 1797181200000,
+  "url": "https://www.faceit.com/en/championship/c9120c99-8681-4107-aaba-3de1e6f97d8c/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 1v1 Aim - 10 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": 10.0,
+  "waluta": "USD",
+  "start": 1797181200000,
+  "url": "https://www.faceit.com/en/championship/f42b1bde-319b-48b7-92ab-ead31f9cf67b/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797183000000,
+  "url": "https://www.faceit.com/en/championship/f43c3dc8-8069-40b9-b04a-9bab31c5a041/"
+ },
+ {
+  "nazwa": "XPrime | AWP - Season 4 | Prize: 100 USD",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": 100.0,
+  "waluta": "USD",
+  "start": 1797184800000,
+  "url": "https://www.faceit.com/en/championship/167d536e-5a50-4d8d-a92f-55edb63d05d4/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797184800000,
+  "url": "https://www.faceit.com/en/championship/2cc4a10e-8f5f-4b0f-82b0-bedbce2f0dae/"
+ },
+ {
+  "nazwa": "Premium - FireTeam - 355k FP",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797184800000,
+  "url": "https://www.faceit.com/en/championship/2f59d7e4-8d6d-4dfe-a885-d1ed930c6289/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 1v1 Aim",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "start": 1797184800000,
+  "url": "https://www.faceit.com/en/championship/a1d76a38-2523-4062-bbba-31f501fee7c5/"
+ },
+ {
+  "nazwa": "Gratis tilmelding - OneDayCup - 3 - Julecup",
+  "platforma": "FACEIT",
+  "organizator": "FACEIT",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "start": 1797184800000,
+  "url": "https://www.faceit.com/en/championship/b87cbbd2-708b-4477-b954-4ee5f6464ef7/"
+ }
+]
