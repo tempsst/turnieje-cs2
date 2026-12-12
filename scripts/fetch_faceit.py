@@ -14,7 +14,9 @@ _org_cache = {}
 
 POINTS = re.compile(r"\d[\d\s.,]*\s*(?:FP|faceit\s*points?|CSCL|points?|pts)\b|\b(?:FP|faceit\s*points?)\b", re.I)
 MONEY = re.compile(r"([€$£])\s?(\d[\d\s.,]*)|(\d[\d\s.,]*)\s?(EUR|USD|PLN|zł|€|\$)", re.I)
-ITEM = re.compile(r"\b(skins?|skiny|case|cases|knife|karambit|bayonet|gloves?|awp|ak-?47|m4a[14]|deagle|desert eagle|glock|usp|sticker|souvenir|steam|gift ?card|voucher|keys?|cash|gotówk\w*)\b", re.I)
+STRONG = re.compile(r"\b(skins?|skiny|knife|karambit|bayonet|gloves?|awp|ak-?47|m4a[14]|deagle|desert eagle|glock|usp|sticker|souvenir|gift ?card|voucher|cash|gotówk\w*)\b", re.I)
+WEAK = re.compile(r"\b(cases?|keys?|steam)\b", re.I)
+PRIZEWORD = re.compile(r"(prize|win|winner|reward|nagrod|wygr|1st|first place)", re.I)
 
 
 def api(path, params=None):
@@ -24,9 +26,9 @@ def api(path, params=None):
         return json.load(r)
 
 
-def mode_of(name):
+def mode_of(name, desc=""):
     n = (name or "").lower()
-    if "wingman" in n: return "Wingman"
+    if "wingman" in n or "wingman" in (desc or "")[:400].lower(): return "Wingman"
     if re.search(r"\b1\s?v\s?1\b|\bduel|\baim\b", n): return "1v1"
     if re.search(r"\b2\s?v\s?2\b|\bduo\b", n): return "2v2"
     return "5v5"
@@ -49,8 +51,12 @@ def prize_info(name, desc):
             amount = None
     item = ""
     if amount is None:
-        for seg in re.split(r"[|\n.]", POINTS.sub(" ", (name or "")) + "|" + POINTS.sub(" ", desc or "")):
-            if ITEM.search(seg):
+        segs = [(x, True) for x in re.split(r"[|\n.]", POINTS.sub(" ", name or ""))]
+        segs += [(x, False) for x in re.split(r"[|\n.]", POINTS.sub(" ", desc or ""))]
+        for seg, in_title in segs:
+            pw = PRIZEWORD.search(seg)
+            ok = (STRONG.search(seg) and (in_title or pw)) or (WEAK.search(seg) and pw)
+            if ok:
                 item = re.sub(r"\s+", " ", seg).strip(" -:*#_")[:70]
                 break
     return amount, cur, item
@@ -72,10 +78,13 @@ def convert(it):
     start = it.get("championship_start")
     if not start: return None
     amount, cur, item = prize_info(it.get("name"), it.get("description"))
+    org = org_name(it)
+    if org.strip().lower() == "faceit":
+        item = ""  # turnieje organizowane przez sam FACEIT: tylko jesli jest kwota
     if amount is None and not item:
         return None  # same punkty FACEIT albo brak nagrody
-    return {"nazwa": it.get("name", "?"), "platforma": "FACEIT", "organizator": org_name(it),
-            "tryb": mode_of(it.get("name")), "prize": amount, "waluta": cur, "rzeczowa": item,
+    return {"nazwa": it.get("name", "?"), "platforma": "FACEIT", "organizator": org,
+            "tryb": mode_of(it.get("name"), it.get("description")), "prize": amount, "waluta": cur, "rzeczowa": item,
             "start": start, "url": (it.get("faceit_url") or "").replace("{lang}", "en")}
 
 
@@ -125,7 +134,9 @@ def main():
     res.sort(key=lambda x: x["start"])
     with open(os.path.join(ROOT, "tournaments.json"), "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
+    from collections import Counter
     print(f"Zapisano {len(res)} turniejow, pominieto {skipped} (tylko punkty FACEIT albo brak nagrody)")
+    print("Tryby:", dict(Counter(t["tryb"] for t in res)))
 
 
 if __name__ == "__main__":

@@ -28,6 +28,19 @@ input{flex:1;min-width:180px}
 .rng input[type=range]{width:100%;accent-color:var(--ac)}
 .rng b{text-align:right}
 .tag.item{background:#2b7bff;color:#fff}
+.dual{position:relative;height:30px;margin:6px 4px 0}
+.dual .trk{position:absolute;left:0;right:0;top:13px;height:4px;border-radius:4px;background:var(--bd)}
+.dual .fill{position:absolute;top:13px;height:4px;border-radius:4px;background:var(--ac)}
+.dual input[type=range]{position:absolute;left:0;top:0;width:100%;height:30px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.dual input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--ac);cursor:pointer}
+.dual input[type=range]::-moz-range-thumb{pointer-events:auto;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--ac);cursor:pointer}
+.dual input[type=range]::-webkit-slider-runnable-track{background:none}
+.dual input[type=range]::-moz-range-track{background:none}
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.ft label{font-size:.8rem;color:var(--mut);display:block;margin-bottom:2px}
+.ft input{width:100%}
+.opt{display:flex;gap:8px;align-items:center;margin:10px 0 0;font-size:.9rem;color:var(--mut);font-weight:400}
+.opt input{flex:none;min-width:0;width:auto}
 .name{font-weight:700;margin:0}
 .meta{color:var(--mut);font-size:.88rem;margin-top:2px}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
@@ -51,10 +64,12 @@ input{flex:1;min-width:180px}
 <div class="bar"><input id="q" type="search" placeholder="Szukaj: nazwa, organizator..."><select id="sort"><option value="date">Sortuj: data</option><option value="prize">Sortuj: pula nagród</option></select></div>
 <div class="lab">Tryb</div><div class="bar" id="modes"></div>
 <div class="lab">Platforma</div><div class="bar" id="plats"></div>
-<div class="lab">Pula nagród (przybliżona, w zł)</div>
-<div class="rng"><span>Od</span><input type="range" id="pmin" min="0" max="1000" step="50" value="0"><b id="pminv">0 zł</b></div>
-<div class="rng"><span>Do</span><input type="range" id="pmax" min="0" max="1000" step="50" value="1000"><b id="pmaxv">1000 zł</b></div>
-<div class="hint" style="color:var(--mut);font-size:.8rem">Nagrody rzeczowe (np. skiny) nie mają kwoty, więc widać je przy suwaku "Od" ustawionym na 0.</div>
+<div class="lab">Start turnieju</div><div class="bar" id="wins"></div>
+<div class="lab">Pula nagród (€)</div>
+<div class="dual"><div class="trk"></div><div class="fill" id="fill"></div>
+<input type="range" id="pmin" min="0" max="1000" step="10" value="0"><input type="range" id="pmax" min="0" max="1000" step="10" value="1000"></div>
+<div class="ft"><div><label>Od</label><input id="fromBox" type="text" inputmode="numeric" value="0"></div><div><label>Do</label><input id="toBox" type="text" inputmode="numeric" value="∞"></div></div>
+<label class="opt"><input type="checkbox" id="rzecz"> Pokaż też turnieje z nagrodą rzeczową (np. skiny), bez kwoty</label>
 <div class="list" id="list"></div>
 </main>
 
@@ -96,15 +111,16 @@ async function load(){
   if(!TURNIEJE.length){TURNIEJE=DEMO;document.getElementById("note").style.display="block"}
   draw();
 }
-const KURS={EUR:4.3,PLN:1,USD:4.0,GBP:5.0}; // przyblizone kursy, do suwaka i sortowania
+const EUR={EUR:1,USD:0.86,PLN:0.23,GBP:1.15}; // przyblizone kursy do euro
+const OKNA=[["Wszystkie",Infinity],["za 1h",1],["za 3h",3],["za 1 dzień",24],["za 3 dni",72]];
 const TRYBY=["1v1","2v2","5v5","Wingman"];
 const LOGA={faceit:"FACEIT",challengermode:"CM",cm:"CM",vieforit:"VIE",fastcup:"FASTCUP"};
 const KOLORY=["#ff6a2b","#2b7bff","#1fae6b","#a855f7","#e5484d","#0ea5b7","#d19a00"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const kolor=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return KOLORY[h%KOLORY.length]};
-const plnOf=t=>t.prize?t.prize*(KURS[t.waluta]||1):0;
-let fMode="Wszystkie",fPlat="Wszystkie";
+const eurOf=t=>t.prize?t.prize*(EUR[t.waluta]||1):0;
+let fMode="Wszystkie",fPlat="Wszystkie",fWin="Wszystkie",hiInf=true;
 window.logoBlad=function(img){const p=img.parentElement;p.style.background=p.dataset.kol;p.textContent=p.dataset.txt};
 
 function chips(el,vals,cur,set){
@@ -120,38 +136,48 @@ function logo(plat){
   const txt=LOGA[k]||plat.slice(0,3).toUpperCase();
   return `<div class="logo" data-kol="${kolor(plat)}" data-txt="${esc(txt)}"><img src="logos/${esc(k)}.png" alt="${esc(plat)}" onerror="logoBlad(this)"></div>`;
 }
-let sliderInit=false;
 function draw(){
   const up=TURNIEJE.filter(t=>t.start>Date.now());
   chips($("modes"),TRYBY.concat([...new Set(up.map(t=>t.tryb))].filter(x=>!TRYBY.includes(x))),fMode,v=>fMode=v);
   chips($("plats"),[...new Set(up.map(t=>t.platforma))].sort(),fPlat,v=>fPlat=v);
-  // suwaki: zakres od 0 do najwiekszej nagrody (zaokraglone w gore do 50 zl)
-  const top=Math.max(0,...up.map(plnOf));
-  const step=top<500?10:top<2000?50:top<10000?100:500;
+  $("wins").innerHTML=OKNA.map(([n])=>`<button class="chip ${n===fWin?"on":""}" data-v="${n}">${n}</button>`).join("");
+  $("wins").querySelectorAll("button").forEach(b=>b.onclick=()=>{fWin=b.dataset.v;draw()});
+  const top=Math.max(0,...up.map(eurOf));
+  const step=top<200?5:top<1000?10:top<5000?50:100;
   const maxP=Math.max(step,Math.ceil(top/step)*step);
   for(const id of ["pmin","pmax"]){$(id).step=step;$(id).max=maxP}
-  if(!sliderInit){$("pmax").value=maxP;sliderInit=true}
+  if(hiInf)$("pmax").value=maxP;
   let lo=+$("pmin").value,hi=+$("pmax").value;
   if(lo>hi){[lo,hi]=[hi,lo]}
-  $("pminv").textContent=lo.toLocaleString("pl-PL")+" zł";
-  $("pmaxv").textContent=(hi>=maxP?"bez limitu":hi.toLocaleString("pl-PL")+" zł");
+  hiInf=hi>=maxP;
+  $("fill").style.left=(lo/maxP*100)+"%";$("fill").style.width=((hi-lo)/maxP*100)+"%";
+  if(document.activeElement!==$("fromBox"))$("fromBox").value=lo;
+  if(document.activeElement!==$("toBox"))$("toBox").value=hiInf?"∞":hi;
   const q=$("q").value.trim().toLowerCase();
+  const wh=OKNA.find(x=>x[0]===fWin)[1];
+  const items=$("rzecz").checked;
   let l=up.filter(t=>(fMode==="Wszystkie"||t.tryb===fMode)&&(fPlat==="Wszystkie"||t.platforma===fPlat)
+    &&(t.start-Date.now()<=wh*3600000)
     &&(!q||(t.nazwa+" "+t.organizator+" "+t.platforma).toLowerCase().includes(q))
-    &&(t.prize?(plnOf(t)>=lo&&(hi>=maxP||plnOf(t)<=hi)):lo===0));
-  l.sort($("sort").value==="prize"?(a,b)=>plnOf(b)-plnOf(a):(a,b)=>a.start-b.start);
+    &&(t.prize>0?(eurOf(t)>=lo&&(hiInf||eurOf(t)<=hi)):(items&&t.rzeczowa&&lo===0)));
+  l.sort($("sort").value==="prize"?(a,b)=>eurOf(b)-eurOf(a):(a,b)=>a.start-b.start);
   $("list").innerHTML=l.length?l.map(t=>{
     const org=t.organizator&&t.organizator.toLowerCase()!==t.platforma.toLowerCase()?" · "+esc(t.organizator):"";
     const nagroda=t.prize?`<div class="prize">${t.prize.toLocaleString("pl-PL")} ${esc(t.waluta)}</div>`
-      :`<div class="prize" style="font-size:.95rem">${esc(t.rzeczowa||"nagroda: sprawdź")}</div>`;
+      :`<div class="prize" style="font-size:.95rem">${esc(t.rzeczowa)}</div>`;
     return `<a class="t" href="${esc(t.url)}" target="_blank" rel="noopener">
       ${logo(t.platforma)}
       <div><p class="name">${esc(t.nazwa)}</p>
         <div class="meta">${esc(t.platforma)}${org}</div>
-        <div class="tags"><span class="tag mode">${esc(t.tryb)}</span>${!t.prize&&t.rzeczowa?'<span class="tag item">nagroda rzeczowa</span>':""}${t.reczny?'<span class="tag">dodane ręcznie</span>':""}</div></div>
+        <div class="tags"><span class="tag mode">${esc(t.tryb)}</span>${!t.prize?'<span class="tag item">nagroda rzeczowa</span>':""}${t.reczny?'<span class="tag">dodane ręcznie</span>':""}</div></div>
       <div class="right">${nagroda}<div class="when">${esc(dataCET(t.start))}</div></div></a>`}).join(""):'<div class="empty">Brak turniejów dla tych filtrów.</div>';
 }
-$("q").oninput=draw;$("sort").onchange=draw;$("pmin").oninput=draw;$("pmax").oninput=draw;load();
+$("pmin").oninput=()=>{draw()};
+$("pmax").oninput=()=>{hiInf=false;draw()};
+$("fromBox").oninput=e=>{const v=parseFloat(e.target.value.replace(",","."));$("pmin").value=isNaN(v)?0:v;draw()};
+$("toBox").oninput=e=>{const v=parseFloat(e.target.value.replace(",","."));if(isNaN(v)){hiInf=true}else{hiInf=false;$("pmax").value=v}draw()};
+$("rzecz").onchange=draw;
+$("q").oninput=draw;$("sort").onchange=draw;load();
 </script>
 </body>
 </html>
