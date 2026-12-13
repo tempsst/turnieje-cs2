@@ -1,38 +1,5 @@
 [
  {
-  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win AGENTS CASE",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Win AGENTS CASE",
-  "start": 1797191400000,
-  "url": "https://www.faceit.com/en/championship/91fe30fa-9f96-4d4b-9d6b-1a479aaeada7/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797193800000,
-  "url": "https://www.faceit.com/en/championship/223416ee-d6d5-417b-b77a-950f56d9bdb0/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797199200000,
-  "url": "https://www.faceit.com/en/championship/45cc6763-0886-4d40-b236-fc6d7c7dff19/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -493,5 +460,126 @@
   "rzeczowa": "WIN CASES DAILY",
   "start": 1797363000000,
   "url": "https://www.faceit.com/en/championship/222361ad-ae0c-4885-b866-0b758f25cc74/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797363000000,
+  "url": "https://www.faceit.com/en/championship/c83ca1b7-3709-4d82-b9f2-235c72d4018e/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797364800000,
+  "url": "https://www.faceit.com/en/championship/c0e1ad13-1b38-4a22-9953-87af27da6f89/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797364800000,
+  "url": "https://www.faceit.com/en/championship/e38dec2e-5241-4529-88b2-030020ef3d5b/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1797365700000,
+  "url": "https://www.faceit.com/en/championship/87f6b58e-f88c-430d-88c7-35a0d552312b/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797366600000,
+  "url": "https://www.faceit.com/en/championship/77b90798-cc86-40e0-89a2-180e5bb8ffb5/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797368400000,
+  "url": "https://www.faceit.com/en/championship/8d1c5ca9-b5c1-4007-9f60-a09a1c4d5721/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797370200000,
+  "url": "https://www.faceit.com/en/championship/e9c223a5-0a30-4386-9215-0c5c3f84f248/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1797372000000,
+  "url": "https://www.faceit.com/en/championship/af9e9d40-c6cd-44e2-82a1-56020d48e593/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797373800000,
+  "url": "https://www.faceit.com/en/championship/45b51208-de8a-431f-b7be-fca71ba9d548/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797375600000,
+  "url": "https://www.faceit.com/en/championship/db811506-a8ed-4627-b381-8cf57969e2dc/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797377400000,
+  "url": "https://www.faceit.com/en/championship/4543e432-4afd-4137-8efb-3b9869dbbe31/"
  }
 ]
