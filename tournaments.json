@@ -1,104 +1,5 @@
 [
  {
-  "nazwa": "FEL 2v2 Cup 2x Buttplugs | Lore (Double 0 Float)",
-  "platforma": "FACEIT",
-  "organizator": "Foreign Euro League",
-  "tryb": "2v2",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797181200000,
-  "url": "https://www.faceit.com/en/championship/c0dbfb25-ea7c-4b50-9f31-bc6dd589b3bf/"
- },
- {
-  "nazwa": "XPrime | Wingman - Season 4 | Prize: 200 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "Wingman",
-  "prize": 200.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797181200000,
-  "url": "https://www.faceit.com/en/championship/c9120c99-8681-4107-aaba-3de1e6f97d8c/"
- },
- {
-  "nazwa": "Hotspawn Community | SA | 1v1 Aim - 10 USD",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 10.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797181200000,
-  "url": "https://www.faceit.com/en/championship/f42b1bde-319b-48b7-92ab-ead31f9cf67b/"
- },
- {
-  "nazwa": "XPrime | Partner Cup | Prize: 100 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797183000000,
-  "url": "https://www.faceit.com/en/championship/0806b259-ed61-4db5-924d-eb18a12ce92d/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797183000000,
-  "url": "https://www.faceit.com/en/championship/f43c3dc8-8069-40b9-b04a-9bab31c5a041/"
- },
- {
-  "nazwa": "XPrime | AWP - Season 4 | Prize: 100 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797184800000,
-  "url": "https://www.faceit.com/en/championship/167d536e-5a50-4d8d-a92f-55edb63d05d4/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797186600000,
-  "url": "https://www.faceit.com/en/championship/93427889-5b28-4025-a196-8250b646b5c4/"
- },
- {
-  "nazwa": "XPrime | AWP - Season 4 | Prize: 100 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797188400000,
-  "url": "https://www.faceit.com/en/championship/fc9c2a91-f967-4ecd-a2ec-e2c3d8672af8/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797190200000,
-  "url": "https://www.faceit.com/en/championship/a2768d2e-fa8c-403f-9410-ab5e0b18ece8/"
- },
- {
   "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win AGENTS CASE",
   "platforma": "FACEIT",
   "organizator": "Romanian Pro League",
@@ -460,5 +361,137 @@
   "rzeczowa": "WIN CASES DAILY",
   "start": 1797335400000,
   "url": "https://www.faceit.com/en/championship/ac403114-c8da-4e58-8482-f6d30b3297a7/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AK-47",
+  "start": 1797343200000,
+  "url": "https://www.faceit.com/en/championship/e93468b5-b0e5-4857-92d3-8ff2dc448e21/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797350400000,
+  "url": "https://www.faceit.com/en/championship/c119c7d7-bf31-4868-b817-6a1bea785142/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797352200000,
+  "url": "https://www.faceit.com/en/championship/d21bfee8-8353-440a-8e81-0cd1beffbae1/"
+ },
+ {
+  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win USP-S | Bleeding Edge",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Win USP-S",
+  "start": 1797353400000,
+  "url": "https://www.faceit.com/en/championship/b665f2cc-e758-4df2-a28c-2c141b7533b4/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1797354000000,
+  "url": "https://www.faceit.com/en/championship/7dd618d5-3a64-4d9a-935e-97323ca801d7/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797355800000,
+  "url": "https://www.faceit.com/en/championship/769e306a-8071-4b3c-ad7b-6cc5f8c8b73e/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1797357600000,
+  "url": "https://www.faceit.com/en/championship/7f575def-49e5-4f60-974b-3bb785cd00f2/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797358500000,
+  "url": "https://www.faceit.com/en/championship/397b816b-0d56-49b8-9804-e4a7bc0f762f/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797359400000,
+  "url": "https://www.faceit.com/en/championship/585a2432-ac0e-465a-b6f9-f599d7db0116/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AK-47",
+  "start": 1797360300000,
+  "url": "https://www.faceit.com/en/championship/67cb323b-9aeb-43a6-921e-73292275811a/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797361200000,
+  "url": "https://www.faceit.com/en/championship/5077148d-261f-415b-9a29-e6424145a462/"
+ },
+ {
+  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "WIN CASES DAILY",
+  "start": 1797363000000,
+  "url": "https://www.faceit.com/en/championship/222361ad-ae0c-4885-b866-0b758f25cc74/"
  }
 ]
