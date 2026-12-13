@@ -449,5 +449,27 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
   "start": 1797280200000,
   "url": "https://www.faceit.com/en/championship/1843cff5-eec6-4d57-bced-ed9f65373dfc/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
+  "start": 1797282000000,
+  "url": "https://www.faceit.com/en/championship/0f679d85-94fc-4a9b-97c9-33b1d5ddd3ae/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1797283800000,
+  "url": "https://www.faceit.com/en/championship/424f147c-0f55-4a08-8c69-cb272f938644/"
  }
 ]
