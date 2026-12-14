@@ -1,38 +1,5 @@
 [
  {
-  "nazwa": "PROSPECTS SHOWDOWN X CSMONEY | Open Qualifier 1",
-  "platforma": "FACEIT",
-  "organizator": "Nemiga Gaming",
-  "tryb": "5v5",
-  "prize": 250.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797260400000,
-  "url": "https://www.faceit.com/en/championship/415dfa68-cf3e-4734-b2ab-ad4407b41010/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
-  "start": 1797264000000,
-  "url": "https://www.faceit.com/en/championship/66db7c23-ef41-480c-a070-925423a2df67/"
- },
- {
-  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win FAMAS | Survivor Z & STICKER SLAB",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Survivor Z & STICKER SLAB",
-  "start": 1797267000000,
-  "url": "https://www.faceit.com/en/championship/ac4761a2-b88d-4f59-8ad0-9a31f7d416d1/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -53,28 +20,6 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - AK-47",
   "start": 1797269400000,
   "url": "https://www.faceit.com/en/championship/bc0024d4-b4ce-49a6-91c6-57d5d322262c/"
- },
- {
-  "nazwa": "XPrime | Partner Cup | Prize: 100 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797269400000,
-  "url": "https://www.faceit.com/en/championship/dc0d11a4-5766-4422-ba43-4d8f394e4cd7/"
- },
- {
-  "nazwa": "XPrime | AWP - Season 4 | Prize: 100 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797271200000,
-  "url": "https://www.faceit.com/en/championship/2ad811db-2689-47e6-bd74-91336b3e4988/"
  },
  {
   "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
@@ -108,17 +53,6 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
   "start": 1797273000000,
   "url": "https://www.faceit.com/en/championship/80616bf9-30af-46af-b855-16c5285a54d9/"
- },
- {
-  "nazwa": "XPrime | Wingman - Season 4 | Prize: 200 USD",
-  "platforma": "FACEIT",
-  "organizator": "XPrime",
-  "tryb": "Wingman",
-  "prize": 200.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797274800000,
-  "url": "https://www.faceit.com/en/championship/22dc2635-2e7c-4c87-95ac-0d9f33d93aa4/"
  },
  {
   "nazwa": "Hotspawn Community | Daily 5v5 | 40 EUR",
@@ -658,5 +592,49 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1797382800000,
   "url": "https://www.faceit.com/en/championship/5437b1c2-6ed7-428c-b16f-8b5eeb15b56e/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
+  "start": 1797386400000,
+  "url": "https://www.faceit.com/en/championship/e5ecfe63-af04-475f-a73d-a6ea967b42b9/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797397200000,
+  "url": "https://www.faceit.com/en/championship/8e390016-1ccf-4ba0-8f26-12dbe4d74a5d/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
+  "start": 1797411600000,
+  "url": "https://www.faceit.com/en/championship/37264c91-f2f3-4949-bb3a-684d97e74ddb/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797415200000,
+  "url": "https://www.faceit.com/en/championship/42e2bd65-c3ee-4b58-8ec9-ced1432847ba/"
  }
 ]
