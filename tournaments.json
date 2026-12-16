@@ -1,82 +1,5 @@
 [
  {
-  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "WIN CASES DAILY",
-  "start": 1797449400000,
-  "url": "https://www.faceit.com/en/championship/7d7ceae6-5fdc-43a4-9400-4a91dbbfcd6e/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797451200000,
-  "url": "https://www.faceit.com/en/championship/50603860-6e48-4729-b3eb-56886b2a50cb/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797451200000,
-  "url": "https://www.faceit.com/en/championship/c2c77f81-0760-4ac9-af8a-54b26eae8fda/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797452100000,
-  "url": "https://www.faceit.com/en/championship/7d98f642-d942-41c7-9b83-a31230a7cc4b/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797453000000,
-  "url": "https://www.faceit.com/en/championship/f6338747-6095-43cc-9914-b9c4bf07466f/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797454800000,
-  "url": "https://www.faceit.com/en/championship/80f95540-15cd-4a04-9baf-78e957c737fa/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797454800000,
-  "url": "https://www.faceit.com/en/championship/ac01ee54-a5b9-4039-ba58-044e3cc260c7/"
- },
- {
   "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -407,6 +330,17 @@
   "url": "https://www.faceit.com/en/championship/12dceceb-b944-46bb-aef7-986ab9d37372/"
  },
  {
+  "nazwa": "1V1 Only Rifle Cup",
+  "platforma": "FACEIT",
+  "organizator": "1V1 Tournaments",
+  "tryb": "1v1",
+  "prize": 3.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797537600000,
+  "url": "https://www.faceit.com/en/championship/70b5b43d-d899-4a3e-b457-a101851000db/"
+ },
+ {
   "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -625,5 +559,82 @@
   "rzeczowa": "",
   "start": 1797598800000,
   "url": "https://www.faceit.com/en/championship/208fe4f4-f494-40ff-8270-658bffca32af/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797598800000,
+  "url": "https://www.faceit.com/en/championship/f2f52afb-08bd-41cb-8c1b-6aa7de2fdf2c/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797602400000,
+  "url": "https://www.faceit.com/en/championship/3dc65cbc-7670-4e99-9995-bfa0b0d1c779/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797606000000,
+  "url": "https://www.faceit.com/en/championship/a7ff160c-099b-4328-84fa-bf97be540018/"
+ },
+ {
+  "nazwa": "JamSkins | 2x2 Aim (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "JAMSkins",
+  "tryb": "1v1",
+  "prize": 183.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797609600000,
+  "url": "https://www.faceit.com/en/championship/6c5f31ca-05fa-46c5-86a5-fcadfb1ef793/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797609600000,
+  "url": "https://www.faceit.com/en/championship/d7bac26e-1395-4612-bb9f-c3aaad42fa90/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797611400000,
+  "url": "https://www.faceit.com/en/championship/0adb46bf-c838-41ee-bf56-2f54c7f92239/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797613200000,
+  "url": "https://www.faceit.com/en/championship/19dacacd-2dd9-41e7-8d56-bffc36696a9a/"
  }
 ]
