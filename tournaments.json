@@ -1,16 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797397200000,
-  "url": "https://www.faceit.com/en/championship/8e390016-1ccf-4ba0-8f26-12dbe4d74a5d/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -680,5 +669,16 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1797539400000,
   "url": "https://www.faceit.com/en/championship/2657b187-6031-434c-9f16-41ea1b18a0ee/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A1-S",
+  "start": 1797541200000,
+  "url": "https://www.faceit.com/en/championship/f24e4ed0-7030-49ef-9cc6-ba7d87e837dd/"
  }
 ]
