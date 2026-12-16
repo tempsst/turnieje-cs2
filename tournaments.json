@@ -1,60 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1797375600000,
-  "url": "https://www.faceit.com/en/championship/db811506-a8ed-4627-b381-8cf57969e2dc/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AK-47 | Uncharted (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AK-47",
-  "start": 1797377400000,
-  "url": "https://www.faceit.com/en/championship/4543e432-4afd-4137-8efb-3b9869dbbe31/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797379200000,
-  "url": "https://www.faceit.com/en/championship/7615bb69-be6d-400a-a476-2475012f92ca/"
- },
- {
-  "nazwa": "Hotspawn Community | SA | 2v2 Aim | 15 USD",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 15.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797379200000,
-  "url": "https://www.faceit.com/en/championship/e3cde330-d318-4610-a09e-bf98fe12479e/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797382800000,
-  "url": "https://www.faceit.com/en/championship/5437b1c2-6ed7-428c-b16f-8b5eeb15b56e/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -253,6 +198,17 @@
   "url": "https://www.faceit.com/en/championship/abf58b20-396a-4a8b-8c6a-8c731198772e/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 2v2 Wingman | 15 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "Wingman",
+  "prize": 15.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797444000000,
+  "url": "https://www.faceit.com/en/championship/2fc660b9-2864-4223-bcc2-bd3dee962ac6/"
+ },
+ {
   "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -286,6 +242,17 @@
   "url": "https://www.faceit.com/en/championship/0467bf4e-b3f0-4fd1-918a-60741b2bb370/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 40 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 40.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797447600000,
+  "url": "https://www.faceit.com/en/championship/93f14a21-3e30-47a1-b0d8-e854fb4e7a23/"
+ },
+ {
   "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
   "platforma": "FACEIT",
   "organizator": "Romanian Pro League",
@@ -295,6 +262,17 @@
   "rzeczowa": "WIN CASES DAILY",
   "start": 1797449400000,
   "url": "https://www.faceit.com/en/championship/7d7ceae6-5fdc-43a4-9400-4a91dbbfcd6e/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797451200000,
+  "url": "https://www.faceit.com/en/championship/50603860-6e48-4729-b3eb-56886b2a50cb/"
  },
  {
   "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
@@ -341,6 +319,17 @@
   "url": "https://www.faceit.com/en/championship/80f95540-15cd-4a04-9baf-78e957c737fa/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 20 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797454800000,
+  "url": "https://www.faceit.com/en/championship/ac01ee54-a5b9-4039-ba58-044e3cc260c7/"
+ },
+ {
   "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -383,6 +372,17 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1797463800000,
   "url": "https://www.faceit.com/en/championship/ea30378e-7755-404d-965a-fed7f6fbedb7/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 2v2 Aim | 15 USD",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 15.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797465600000,
+  "url": "https://www.faceit.com/en/championship/339fd830-5c8c-4af6-bc1a-c8ae9ea6feab/"
  },
  {
   "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
@@ -517,6 +517,17 @@
   "url": "https://www.faceit.com/en/championship/b1b52ae1-548f-4907-96a5-8732eb570da6/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 30 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 30.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797523200000,
+  "url": "https://www.faceit.com/en/championship/b9ffc9ed-f64a-4aa8-a4b6-b7d6d67ff875/"
+ },
+ {
   "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -594,6 +605,17 @@
   "url": "https://www.faceit.com/en/championship/142144ca-ca25-4111-9f22-dd075be18e8f/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 40 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 40.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797534000000,
+  "url": "https://www.faceit.com/en/championship/9712c7a0-b0ad-4512-ab8d-f04fd7a81d97/"
+ },
+ {
   "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -625,5 +647,27 @@
   "rzeczowa": "WIN CASES DAILY",
   "start": 1797535800000,
   "url": "https://www.faceit.com/en/championship/e0b3a016-f433-4179-93dc-3d7cf6523e65/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 1v1 Aim | 20 USD",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797537600000,
+  "url": "https://www.faceit.com/en/championship/12dceceb-b944-46bb-aef7-986ab9d37372/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797537600000,
+  "url": "https://www.faceit.com/en/championship/f82880ce-8150-472e-a92e-8db344d9733d/"
  }
 ]
