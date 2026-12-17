@@ -1,137 +1,5 @@
 [
  {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797523200000,
-  "url": "https://www.faceit.com/en/championship/2b23039c-94dc-4012-a050-cd67598bd84a/"
- },
- {
-  "nazwa": "CSGOFAST Mecha Industries Duel",
-  "platforma": "FACEIT",
-  "organizator": "CSGOFAST",
-  "tryb": "1v1",
-  "prize": 50.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797523200000,
-  "url": "https://www.faceit.com/en/championship/430a6425-f48d-46a9-ac47-439b6aba280a/"
- },
- {
-  "nazwa": "JamSkins | 1x1 (WIN SKINS)",
-  "platforma": "FACEIT",
-  "organizator": "JAMSkins",
-  "tryb": "5v5",
-  "prize": 183.0,
-  "waluta": "USD",
-  "rzeczowa": "",
-  "start": 1797523200000,
-  "url": "https://www.faceit.com/en/championship/b1b52ae1-548f-4907-96a5-8732eb570da6/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 30 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 30.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797523200000,
-  "url": "https://www.faceit.com/en/championship/b9ffc9ed-f64a-4aa8-a4b6-b7d6d67ff875/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797525000000,
-  "url": "https://www.faceit.com/en/championship/bfa65cc6-51fc-49b8-b14f-9bc62d0522bb/"
- },
- {
-  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win CZ75-Auto | Eco",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "◉ Prizes in this tournament consist of OR CS2 Skins OR AutoFull Gear",
-  "start": 1797526200000,
-  "url": "https://www.faceit.com/en/championship/4a1abf21-1267-4b73-ba0c-46c801961657/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797526800000,
-  "url": "https://www.faceit.com/en/championship/c853de56-709a-4108-a412-99c26ae33fb9/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797528600000,
-  "url": "https://www.faceit.com/en/championship/2136ec07-c472-4978-bdd0-0e8ee958edbe/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797530400000,
-  "url": "https://www.faceit.com/en/championship/62e0ef24-b299-492d-9d2d-10272d3c3da9/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797532200000,
-  "url": "https://www.faceit.com/en/championship/4aee2559-411a-4be2-ad48-0d94ac04c93a/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797534000000,
-  "url": "https://www.faceit.com/en/championship/142144ca-ca25-4111-9f22-dd075be18e8f/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 5v5 | 40 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "5v5",
-  "prize": 40.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797534000000,
-  "url": "https://www.faceit.com/en/championship/9712c7a0-b0ad-4512-ab8d-f04fd7a81d97/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -680,5 +548,82 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1797629400000,
   "url": "https://www.faceit.com/en/championship/80ffc3c9-1873-4ba3-96d1-a2e20ea3904a/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797631200000,
+  "url": "https://www.faceit.com/en/championship/4a0eb821-47a9-48d7-992f-b7afc2b0ee03/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797633000000,
+  "url": "https://www.faceit.com/en/championship/0694e3d4-c54d-4e7c-b54f-4b944128d127/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797634800000,
+  "url": "https://www.faceit.com/en/championship/f0274f37-28cf-4b6b-830e-eaa165ab4498/"
+ },
+ {
+  "nazwa": "Hotspawn Community | SA | 2v2 Aim | 15 USD",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 15.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1797638400000,
+  "url": "https://www.faceit.com/en/championship/01a4b87b-4262-4d00-9122-2d8d950afa06/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797638400000,
+  "url": "https://www.faceit.com/en/championship/5f81976c-22b9-49f1-af0c-c8310a819211/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797645600000,
+  "url": "https://www.faceit.com/en/championship/32990d7c-55ed-4329-a459-ac542cbc527d/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797656400000,
+  "url": "https://www.faceit.com/en/championship/02296d9f-5469-4456-996f-0d8be668e107/"
  }
 ]
