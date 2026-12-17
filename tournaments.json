@@ -658,5 +658,27 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
   "start": 1797624000000,
   "url": "https://www.faceit.com/en/championship/94da2236-9c45-49b8-8db4-ee6498a422dc/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797624900000,
+  "url": "https://www.faceit.com/en/championship/71c9179f-ae04-4cf0-bd21-2cad91469e29/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797625800000,
+  "url": "https://www.faceit.com/en/championship/51d28901-2bee-467d-906f-9c4ad36bab56/"
  }
 ]
