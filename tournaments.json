@@ -1,27 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797602400000,
-  "url": "https://www.faceit.com/en/championship/3dc65cbc-7670-4e99-9995-bfa0b0d1c779/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797606000000,
-  "url": "https://www.faceit.com/en/championship/a7ff160c-099b-4328-84fa-bf97be540018/"
- },
- {
   "nazwa": "JamSkins | 2x2 Aim (WIN SKINS)",
   "platforma": "FACEIT",
   "organizator": "JAMSkins",
@@ -570,5 +548,71 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1797705000000,
   "url": "https://www.faceit.com/en/championship/7c88f2cb-48dc-4364-9f2a-8d77c4ada503/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 150 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 150.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1797706800000,
+  "url": "https://www.faceit.com/en/championship/d77a0f45-0c6c-45f7-8d62-ae4c4efc3064/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797706800000,
+  "url": "https://www.faceit.com/en/championship/e1445496-8189-418d-8c29-3efefdf99c5f/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797707700000,
+  "url": "https://www.faceit.com/en/championship/1d9386ed-4c47-4bb7-9158-6e2b9624f22e/"
+ },
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win HUNTSMAN WEAPON CASE",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Win HUNTSMAN WEAPON CASE",
+  "start": 1797708600000,
+  "url": "https://www.faceit.com/en/championship/78e51168-550f-47c6-8a58-e2bfc89cd9d1/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1797708600000,
+  "url": "https://www.faceit.com/en/championship/9197b5a1-bffd-4a33-8c44-cc38b2a36795/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1797710400000,
+  "url": "https://www.faceit.com/en/championship/16bff464-f62d-4f95-a2f1-bb549e5f7bc8/"
  }
 ]
