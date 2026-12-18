@@ -1,16 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797580800000,
-  "url": "https://www.faceit.com/en/championship/d4a0b4cf-f72e-4640-b02f-915d0dff0845/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -570,71 +559,5 @@
   "rzeczowa": "Brace For Impact: EU Women's Cash Cup December 2026",
   "start": 1797699600000,
   "url": "https://www.faceit.com/en/championship/c0ef699b-83f3-48d0-9fbf-0755f0455749/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797701400000,
-  "url": "https://www.faceit.com/en/championship/f68bf7b5-4afe-4b8b-a0eb-03c8525eb537/"
- },
- {
-  "nazwa": "GRAN FINAL 5V5 Spanish Circuit by Winamax",
-  "platforma": "FACEIT",
-  "organizator": "CS2 Spanish Circuit by WINAMAX",
-  "tryb": "5v5",
-  "prize": 5000.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1797703200000,
-  "url": "https://www.faceit.com/en/championship/5f412aed-7746-4381-99cc-9a4a96a0be5e/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797703200000,
-  "url": "https://www.faceit.com/en/championship/cd8d4fff-aa7d-4d63-bf0f-4811a431847c/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797703200000,
-  "url": "https://www.faceit.com/en/championship/f8163782-dd2a-4b8a-9c93-a088429f3832/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797704100000,
-  "url": "https://www.faceit.com/en/championship/a43391af-2486-43d7-8b3f-249b6507e201/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797705000000,
-  "url": "https://www.faceit.com/en/championship/7c88f2cb-48dc-4364-9f2a-8d77c4ada503/"
  }
 ]
