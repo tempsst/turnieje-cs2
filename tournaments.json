@@ -1,27 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1797645600000,
-  "url": "https://www.faceit.com/en/championship/32990d7c-55ed-4329-a459-ac542cbc527d/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797656400000,
-  "url": "https://www.faceit.com/en/championship/02296d9f-5469-4456-996f-0d8be668e107/"
- },
- {
   "nazwa": "ROPL x AutoFull: 1v1 Arena | Win P2000 | Obsidian",
   "platforma": "FACEIT",
   "organizator": "Romanian Pro League",
@@ -559,16 +537,5 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - USP-S",
   "start": 1797782400000,
   "url": "https://www.faceit.com/en/championship/a5d0da4d-a80d-4715-95ec-f746ad6af2ff/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1797786000000,
-  "url": "https://www.faceit.com/en/championship/c19228a3-468a-49ce-a404-116a15b084af/"
  }
 ]
