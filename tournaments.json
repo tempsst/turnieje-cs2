@@ -1,27 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - USP-S | Torque (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - USP-S",
-  "start": 1797757200000,
-  "url": "https://www.faceit.com/en/championship/af7f33eb-3628-42c6-9125-fd79587eb119/"
- },
- {
-  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win SSG 08 | Fever Dream",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "◉ Prizes in this tournament consist of OR CS2 Skins OR AutoFull Gear",
-  "start": 1797760200000,
-  "url": "https://www.faceit.com/en/championship/39fefd88-3570-4f9a-aeae-4cafd0c5d028/"
- },
- {
   "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win HUNTSMAN WEAPON CASE",
   "platforma": "FACEIT",
   "organizator": "Romanian Pro League",
@@ -363,6 +341,17 @@
   "url": "https://www.faceit.com/en/championship/d89fd995-717a-43e0-bb3a-8f4c1feadfac/"
  },
  {
+  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "WIN CASES DAILY",
+  "start": 1797856200000,
+  "url": "https://www.faceit.com/en/championship/7ea1ed49-8e11-4983-b7d5-74ba3c2a73e3/"
+ },
+ {
   "nazwa": "Duo Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -438,6 +427,17 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
   "start": 1797879600000,
   "url": "https://www.faceit.com/en/championship/f4151485-f396-4329-91aa-48bc921427ec/"
+ },
+ {
+  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "WIN CASES DAILY",
+  "start": 1797881400000,
+  "url": "https://www.faceit.com/en/championship/4a5fcaf9-f577-4143-8b25-af1eed6d044d/"
  },
  {
   "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
