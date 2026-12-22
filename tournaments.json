@@ -7,72 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797888600000,
-  "url": "https://www.faceit.com/en/championship/01af6d73-47bd-4690-8d8c-206ed32e180d/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797890400000,
-  "url": "https://www.faceit.com/en/championship/baa0e3f6-ce0a-443e-857e-dac265dc3dfa/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797892200000,
-  "url": "https://www.faceit.com/en/championship/e660eeaa-9fbf-4c69-83e8-dea55119ea02/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797894000000,
-  "url": "https://www.faceit.com/en/championship/fcc65d0a-c360-4e2a-bbd8-d879079910d0/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797897600000,
-  "url": "https://www.faceit.com/en/championship/ad897e59-8362-4066-a03a-9b0a6eb82bba/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797904800000,
-  "url": "https://www.faceit.com/en/championship/9576a328-1f96-45d6-905a-35886e3e6125/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
   "start": 1797915600000,
   "url": "https://www.faceit.com/en/championship/c61dffee-be77-44ed-9476-4eaf46086fb2/"
  },
@@ -581,5 +515,115 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
   "start": 1798039800000,
   "url": "https://www.faceit.com/en/championship/b22cdc95-4bff-434c-b680-dfc765d7caa0/"
+ },
+ {
+  "nazwa": "CSGOFAST Neo-Noir Duo",
+  "platforma": "FACEIT",
+  "organizator": "CSGOFAST",
+  "tryb": "Wingman",
+  "prize": 50.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1798041600000,
+  "url": "https://www.faceit.com/en/championship/30095de4-4210-4118-a1db-6563da30c9e6/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798041600000,
+  "url": "https://www.faceit.com/en/championship/4f58b991-1cb5-4c57-b32a-00042c735c1f/"
+ },
+ {
+  "nazwa": "JamSkins | 1x1 (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "JAMSkins",
+  "tryb": "5v5",
+  "prize": 183.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1798041600000,
+  "url": "https://www.faceit.com/en/championship/9932f551-77b7-4eb4-9fa3-35a06164365f/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798043400000,
+  "url": "https://www.faceit.com/en/championship/52f6449d-87d7-4e1d-b2e2-ab10f70e35d4/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798045200000,
+  "url": "https://www.faceit.com/en/championship/9fbcf92a-d5f9-4440-bd92-c59dc53631d2/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798047000000,
+  "url": "https://www.faceit.com/en/championship/711c0ba8-536c-46ef-87bf-391b60dd98ff/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798047900000,
+  "url": "https://www.faceit.com/en/championship/f01c0191-9fe5-47e7-8788-dbffc9c4f038/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 2v2 Wingman | 15 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "Wingman",
+  "prize": 15.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798048800000,
+  "url": "https://www.faceit.com/en/championship/51776f55-0a3a-470a-b90e-02c4965e9a0d/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798048800000,
+  "url": "https://www.faceit.com/en/championship/b15f393a-692a-4325-a3a9-618e466bd1a4/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798050600000,
+  "url": "https://www.faceit.com/en/championship/9b8e67c9-2b02-444d-b17b-2b6701a4a679/"
  }
 ]
