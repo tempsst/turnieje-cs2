@@ -7,28 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
-  "start": 1797915600000,
-  "url": "https://www.faceit.com/en/championship/c61dffee-be77-44ed-9476-4eaf46086fb2/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AUG | Random Access (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1797926400000,
-  "url": "https://www.faceit.com/en/championship/99619df7-07f1-4a0d-a148-5a86dcae39f0/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A1-S | Liquidation (Battle-Scarred)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A1-S",
   "start": 1797937200000,
   "url": "https://www.faceit.com/en/championship/5f87031d-2131-480f-a192-6f95f19b3386/"
  },
@@ -625,5 +603,38 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
   "start": 1798050600000,
   "url": "https://www.faceit.com/en/championship/9b8e67c9-2b02-444d-b17b-2b6701a4a679/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798052400000,
+  "url": "https://www.faceit.com/en/championship/8e7a6079-c292-4502-acb4-cbc7a02a1f25/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 50 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 50.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798052400000,
+  "url": "https://www.faceit.com/en/championship/99081afa-928f-4d27-b5cb-3e48e252a56a/"
+ },
+ {
+  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "WIN CASES DAILY",
+  "start": 1798054200000,
+  "url": "https://www.faceit.com/en/championship/b90fb384-655b-40ce-a932-d3e189985f41/"
  }
 ]
