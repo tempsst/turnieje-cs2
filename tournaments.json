@@ -7,50 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1797991200000,
-  "url": "https://www.faceit.com/en/championship/911bb411-e3c7-4f5f-af5f-7a8cd4e1c039/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798002000000,
-  "url": "https://www.faceit.com/en/championship/0bf3a151-fdaa-4e3a-b3ed-d105f0d7e11d/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798016400000,
-  "url": "https://www.faceit.com/en/championship/83046496-162e-49b6-96e0-ebeddd7152da/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1798020000000,
-  "url": "https://www.faceit.com/en/championship/7a2e3eeb-8203-466b-a6ee-28ec19426767/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
   "start": 1798023600000,
   "url": "https://www.faceit.com/en/championship/a9fd6ca5-a41d-4f76-b213-5627346c07fa/"
  },
@@ -636,5 +592,93 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
   "start": 1798138800000,
   "url": "https://www.faceit.com/en/championship/7fe76c0b-3825-47ed-8572-5bb7b4a8009a/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798139700000,
+  "url": "https://www.faceit.com/en/championship/725a9324-494e-45ec-9e97-92e62f56fde7/"
+ },
+ {
+  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "WIN CASES DAILY",
+  "start": 1798140600000,
+  "url": "https://www.faceit.com/en/championship/2fec926c-6172-4517-be6c-ee91471f96c7/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798140600000,
+  "url": "https://www.faceit.com/en/championship/4da42eaf-4fb0-4c66-8ed2-36016166d349/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798142400000,
+  "url": "https://www.faceit.com/en/championship/1f12837e-1b75-4457-a9c6-9ebf04d88d3c/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798142400000,
+  "url": "https://www.faceit.com/en/championship/9aca8630-7ead-49cf-9479-bf9a25e041b2/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798143300000,
+  "url": "https://www.faceit.com/en/championship/fc0cccc7-2e7d-43f4-a6c9-3297800321d1/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798144200000,
+  "url": "https://www.faceit.com/en/championship/9989c580-1707-4a7a-956a-49087a32166b/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798146000000,
+  "url": "https://www.faceit.com/en/championship/7fd7a1e3-b5b4-4dd2-8ecb-cf4ef017e8ea/"
  }
 ]
