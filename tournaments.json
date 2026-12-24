@@ -1,159 +1,5 @@
 [
  {
-  "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "WIN CASES DAILY",
-  "start": 1798054200000,
-  "url": "https://www.faceit.com/en/championship/b90fb384-655b-40ce-a932-d3e189985f41/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798056000000,
-  "url": "https://www.faceit.com/en/championship/7c50ae12-1c5c-4fa1-b4da-6605f5d92711/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798056000000,
-  "url": "https://www.faceit.com/en/championship/942ce9e3-17e0-4b91-bf4a-1468f04704c9/"
- },
- {
-  "nazwa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP",
-  "start": 1798056900000,
-  "url": "https://www.faceit.com/en/championship/4b9c2e96-4bb6-4288-b1f7-367fc4b3c5ce/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798057800000,
-  "url": "https://www.faceit.com/en/championship/9b8a3a68-4b7d-4b43-9ada-9b23364e84c3/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 5v5 | 50 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "5v5",
-  "prize": 50.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798057800000,
-  "url": "https://www.faceit.com/en/championship/ac4561f0-4e8a-48ff-8911-065fd7997f31/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798059600000,
-  "url": "https://www.faceit.com/en/championship/1b90a730-8dc9-47f9-9886-15c29ca8021c/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1798059600000,
-  "url": "https://www.faceit.com/en/championship/c073b1b8-e5f6-4997-89ce-cda47237a22c/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1798063200000,
-  "url": "https://www.faceit.com/en/championship/e5686882-2d02-4d93-897b-866d30ab0c63/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
-  "start": 1798065000000,
-  "url": "https://www.faceit.com/en/championship/f63c109d-36f0-4280-99a5-2ac850b2a93c/"
- },
- {
-  "nazwa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP",
-  "start": 1798066800000,
-  "url": "https://www.faceit.com/en/championship/49a367bc-46c3-48ac-9dda-6f52b8891ca3/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798068600000,
-  "url": "https://www.faceit.com/en/championship/88adb66e-8a45-41f3-80d0-142d239970fb/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798070400000,
-  "url": "https://www.faceit.com/en/championship/7b308ae9-7998-4312-84ac-bd9ce48776d3/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798074000000,
-  "url": "https://www.faceit.com/en/championship/886dc61d-508d-4852-ad15-88a4d5e25c0b/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -484,13 +330,13 @@
   "url": "https://www.faceit.com/en/championship/2dbddf8a-3083-4714-ac70-89430ae722f6/"
  },
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "nazwa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP | Arsenic Spill (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
   "tryb": "1v1",
   "prize": null,
   "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "rzeczowa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP",
   "start": 1798151400000,
   "url": "https://www.faceit.com/en/championship/aca2ea76-4801-4fb3-804d-b1dd60d0bd1b/"
  },
@@ -506,13 +352,13 @@
   "url": "https://www.faceit.com/en/championship/e289cf59-f6bd-4d75-aee0-2ff72d0ed609/"
  },
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Arsenic Spill (Factory New)",
+  "nazwa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP | Arsenic Spill (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
   "tryb": "1v1",
   "prize": null,
   "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "rzeczowa": "1v1 Showdown -[Razed io]- 1st Place Prize - AWP",
   "start": 1798155000000,
   "url": "https://www.faceit.com/en/championship/af74f652-681f-42ec-8410-db032e407865/"
  },
@@ -636,5 +482,181 @@
   "rzeczowa": "",
   "start": 1798207200000,
   "url": "https://www.faceit.com/en/championship/fca8c27d-1f33-4fb0-b88f-e7d986bca8a4/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
+  "start": 1798210800000,
+  "url": "https://www.faceit.com/en/championship/da6bdbfe-6ad4-4279-9b52-ef24b6a83341/"
+ },
+ {
+  "nazwa": "JamSkins | 2x2 Aim (WIN SKINS)",
+  "platforma": "FACEIT",
+  "organizator": "JAMSkins",
+  "tryb": "1v1",
+  "prize": 183.0,
+  "waluta": "USD",
+  "rzeczowa": "",
+  "start": 1798214400000,
+  "url": "https://www.faceit.com/en/championship/05733d30-8004-41d5-a566-78fc4e762f95/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
+  "start": 1798214400000,
+  "url": "https://www.faceit.com/en/championship/6d258819-4b9f-44fb-9ebc-52f1ff926207/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
+  "start": 1798216200000,
+  "url": "https://www.faceit.com/en/championship/bc9fbf41-0484-47bc-9d61-fd49207ca958/"
+ },
+ {
+  "nazwa": "ROPL x AutoFull: 1v1 Arena | Win P90 | Chopper",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "◉ Prizes in this tournament consist of OR CS2 Skins OR AutoFull Gear",
+  "start": 1798217400000,
+  "url": "https://www.faceit.com/en/championship/b7ee35cb-f9a4-41bb-b0e5-f042943a01a2/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
+  "start": 1798218000000,
+  "url": "https://www.faceit.com/en/championship/09882ced-916d-40f6-b397-f65b7f273bfd/"
+ },
+ {
+  "nazwa": "M33 | Skin Aim 1x1 [77]",
+  "platforma": "FACEIT",
+  "organizator": "M33",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Skin Aim 1x1 [77]",
+  "start": 1798218000000,
+  "url": "https://www.faceit.com/en/championship/6ab0d1e8-cec7-4815-8ff1-f3e33e597df9/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
+  "start": 1798219800000,
+  "url": "https://www.faceit.com/en/championship/5d5da986-ecf6-4b2c-ab23-71e0b51d4b51/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
+  "start": 1798221600000,
+  "url": "https://www.faceit.com/en/championship/18d9ec97-e4c6-4253-8dfb-2f908ab996d5/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
+  "start": 1798223400000,
+  "url": "https://www.faceit.com/en/championship/62822fc6-aee3-46c8-9ae1-62ea25bc86c5/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
+  "start": 1798225200000,
+  "url": "https://www.faceit.com/en/championship/37fc78f2-ed6f-43a3-bea5-a57ffab8e017/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
+  "start": 1798226100000,
+  "url": "https://www.faceit.com/en/championship/d06a695b-09e6-4c75-98a8-b765523a025e/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
+  "start": 1798227000000,
+  "url": "https://www.faceit.com/en/championship/96a7d93c-4586-4d86-92cf-c76068b58871/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
+  "start": 1798228800000,
+  "url": "https://www.faceit.com/en/championship/4c929fca-11ab-4bc6-b415-5ab03d72baa7/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
+  "start": 1798229700000,
+  "url": "https://www.faceit.com/en/championship/04fe4589-cfa7-4368-8a5b-ac5a30553c1e/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
+  "start": 1798230600000,
+  "url": "https://www.faceit.com/en/championship/582a7de9-157c-4617-af75-d7f8a5b18df8/"
  }
 ]
