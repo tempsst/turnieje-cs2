@@ -1,170 +1,5 @@
 [
  {
-  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win HUNTSMAN WEAPON CASE",
-  "platforma": "FACEIT",
-  "organizator": "Romanian Pro League",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Win HUNTSMAN WEAPON CASE",
-  "start": 1798307400000,
-  "url": "https://www.faceit.com/en/championship/d7bf0229-b4db-4d68-84c0-71ec976536f3/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
-  "start": 1798308000000,
-  "url": "https://www.faceit.com/en/championship/04326562-7014-4d0f-8aef-63cf53532550/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
-  "start": 1798308000000,
-  "url": "https://www.faceit.com/en/championship/f1468049-b7b1-4681-9fba-94c9f0e256af/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
-  "start": 1798308900000,
-  "url": "https://www.faceit.com/en/championship/4981c0ad-2639-4600-b5f1-87b150f96fbd/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
-  "start": 1798309800000,
-  "url": "https://www.faceit.com/en/championship/6465d9c9-7bd5-49c7-9989-94cfb505df2f/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 5v5 | 150 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "5v5",
-  "prize": 150.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798311600000,
-  "url": "https://www.faceit.com/en/championship/bb41e450-a43d-47d8-85c0-fbc1a1b367bf/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
-  "start": 1798311600000,
-  "url": "https://www.faceit.com/en/championship/d7ac5d02-fb0e-443c-bd71-e63b62cb1936/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - M4A4",
-  "start": 1798312500000,
-  "url": "https://www.faceit.com/en/championship/6c3bbf71-29c6-4d3e-aa4a-33dd7e3e5b52/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
-  "start": 1798313400000,
-  "url": "https://www.faceit.com/en/championship/73314210-a378-4e7e-8e60-e1c8234d6cff/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
-  "start": 1798315200000,
-  "url": "https://www.faceit.com/en/championship/147ba1d9-f6af-41ae-8f84-0949b28c4ed7/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
-  "start": 1798317000000,
-  "url": "https://www.faceit.com/en/championship/836299b6-6e65-499b-9cae-60188a4881b9/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 5v5 | 100 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "5v5",
-  "prize": 100.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798317000000,
-  "url": "https://www.faceit.com/en/championship/ce4afad6-dcfa-420f-9141-0ff7ff5fbcb0/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
-  "start": 1798318800000,
-  "url": "https://www.faceit.com/en/championship/9d40a2a2-0fb5-412c-b61d-c76c6f86e7b4/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
-  "start": 1798319700000,
-  "url": "https://www.faceit.com/en/championship/a3cef65e-7216-4a20-b734-a6e3b23e8ee9/"
- },
- {
-  "nazwa": "Duo Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "2v2",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "Duo Showdown - 1st Place Prize - Glock-18",
-  "start": 1798320600000,
-  "url": "https://www.faceit.com/en/championship/c1a057f5-4de2-4703-8ea6-5fed8e971e44/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -537,5 +372,16 @@
   "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
   "start": 1798412400000,
   "url": "https://www.faceit.com/en/championship/aa200205-29ce-4436-b936-8e66428acab1/"
+ },
+ {
+  "nazwa": "M33 - Skins Cup 5x5 [2]",
+  "platforma": "FACEIT",
+  "organizator": "M33",
+  "tryb": "5v5",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "M33 - Skins Cup 5x5 [2]",
+  "start": 1798473600000,
+  "url": "https://www.faceit.com/en/championship/b574c9bb-3204-4185-8f99-68307537a62d/"
  }
 ]
