@@ -7,28 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
-  "start": 1798250400000,
-  "url": "https://www.faceit.com/en/championship/e7eb794f-f528-4256-ade0-33e83b0bbfd1/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - M4A4 | Etch Lord (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - M4A4",
-  "start": 1798261200000,
-  "url": "https://www.faceit.com/en/championship/97b607d3-7933-4753-9c51-9415d90169ed/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Glock-18 | Umbral Rabbit (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Glock-18",
   "start": 1798282800000,
   "url": "https://www.faceit.com/en/championship/5319e50e-c45a-4c3b-82be-9fd111147846/"
  },
@@ -559,5 +537,60 @@
   "rzeczowa": "Win HUNTSMAN WEAPON CASE",
   "start": 1798393800000,
   "url": "https://www.faceit.com/en/championship/eb598cd8-fd46-4d9f-8a1e-b2d3644772f0/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - USP-S | Torque (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - USP-S",
+  "start": 1798394400000,
+  "url": "https://www.faceit.com/en/championship/b39895fb-b8ba-4979-babc-3345f380c5bb/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798396200000,
+  "url": "https://www.faceit.com/en/championship/660a7667-f14c-4222-b53a-aefa16b5f02b/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - USP-S | Torque (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - USP-S",
+  "start": 1798398000000,
+  "url": "https://www.faceit.com/en/championship/53551635-1a20-4627-bea1-80e95ca41f44/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 150 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 150.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798398000000,
+  "url": "https://www.faceit.com/en/championship/dbeb7eb7-4502-4550-8073-ced37c5a6f0c/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - P90 | Traction (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798399800000,
+  "url": "https://www.faceit.com/en/championship/6e298c81-1fae-44c9-a9b3-64819eccf098/"
  }
 ]
