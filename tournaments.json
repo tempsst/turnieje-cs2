@@ -1,49 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798423200000,
-  "url": "https://www.faceit.com/en/championship/956a37b5-ca61-4f33-87dc-b44e5e5a4e65/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798434000000,
-  "url": "https://www.faceit.com/en/championship/024b6f49-d014-4c88-a4e9-3a1d26f1c3b7/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798444800000,
-  "url": "https://www.faceit.com/en/championship/bb5841f8-5a23-4547-adf3-45f1b83086a7/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798455600000,
-  "url": "https://www.faceit.com/en/championship/f7874b90-ae45-4d23-8b28-fc7a782fe7eb/"
- },
- {
   "nazwa": "ROPL x SkinClub: 1v1 Arena | WIN CASES DAILY",
   "platforma": "FACEIT",
   "organizator": "Romanian Pro League",
@@ -548,5 +504,71 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
   "start": 1798578000000,
   "url": "https://www.faceit.com/en/championship/e8fa7b06-62b9-43f7-8b3b-04cf9a8892dc/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798579800000,
+  "url": "https://www.faceit.com/en/championship/3460014f-1a55-4e22-8b99-7d6dc73a3d52/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798581600000,
+  "url": "https://www.faceit.com/en/championship/cd48f05f-9082-400d-9f12-31c75630f2af/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798583400000,
+  "url": "https://www.faceit.com/en/championship/7d79a0b9-672c-460f-bbdb-bab63943a6aa/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798585200000,
+  "url": "https://www.faceit.com/en/championship/edb94e2b-3837-4f99-873f-3a4ebaaee465/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798587000000,
+  "url": "https://www.faceit.com/en/championship/49f5a1f4-2bd2-4ce6-ae8a-4ae42d7cd15b/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798588800000,
+  "url": "https://www.faceit.com/en/championship/70681980-307d-4ebd-bbe4-ea50ef38a213/"
  }
 ]
