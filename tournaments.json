@@ -7,50 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798498800000,
-  "url": "https://www.faceit.com/en/championship/5fa84b88-cc87-47db-9e7f-5845e1505c7b/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798502400000,
-  "url": "https://www.faceit.com/en/championship/4f089bc3-1a93-4fee-8926-e01b580db06e/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798509600000,
-  "url": "https://www.faceit.com/en/championship/ce21660c-b115-40e3-a958-8addfb72fa91/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Acheron (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798520400000,
-  "url": "https://www.faceit.com/en/championship/81506496-1deb-4fcc-9542-5914c947c28f/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Trigger Discipline (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798531200000,
   "url": "https://www.faceit.com/en/championship/13b5500f-05aa-4a89-8345-accd74435760/"
  },
@@ -603,5 +559,82 @@
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798653600000,
   "url": "https://www.faceit.com/en/championship/6661819f-33d7-44e6-884d-c9e31bcbd7d6/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798655400000,
+  "url": "https://www.faceit.com/en/championship/51efab2e-7a31-49a0-9e22-1246a59d4058/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798657200000,
+  "url": "https://www.faceit.com/en/championship/c31c6db4-b58e-4539-977f-05f8997a1add/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798660800000,
+  "url": "https://www.faceit.com/en/championship/985cdfe7-aaff-41c8-8aef-f01d21fe506b/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798660800000,
+  "url": "https://www.faceit.com/en/championship/d8a9d6c3-8f68-4c5a-b32f-b5993b5017f2/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798661700000,
+  "url": "https://www.faceit.com/en/championship/3f430605-c2d0-46b4-8d44-573c18d01290/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798662600000,
+  "url": "https://www.faceit.com/en/championship/a6f8e125-8122-4ae0-830a-a9a81e558218/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798664400000,
+  "url": "https://www.faceit.com/en/championship/165691f7-0af8-4312-9daf-6dc6cb74ff1d/"
  }
 ]
