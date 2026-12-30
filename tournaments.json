@@ -7,50 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798588800000,
-  "url": "https://www.faceit.com/en/championship/70681980-307d-4ebd-bbe4-ea50ef38a213/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1798592400000,
-  "url": "https://www.faceit.com/en/championship/47c0ae38-8cd9-48a2-91ad-19dbc77ddf1b/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798596000000,
-  "url": "https://www.faceit.com/en/championship/7d70d5aa-99b8-48e6-8794-51eae1af77f9/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1798606800000,
-  "url": "https://www.faceit.com/en/championship/626e93e7-9262-41ff-a03c-0bba713b798e/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798621200000,
   "url": "https://www.faceit.com/en/championship/9e95f3ec-ecb0-4e39-ad2c-cc4888f65d87/"
  },
@@ -264,17 +220,6 @@
   "url": "https://www.faceit.com/en/championship/c31c6db4-b58e-4539-977f-05f8997a1add/"
  },
  {
-  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798660800000,
-  "url": "https://www.faceit.com/en/championship/985cdfe7-aaff-41c8-8aef-f01d21fe506b/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -317,17 +262,6 @@
   "rzeczowa": "Duo Showdown -[Razed io]- 1st Place Prize - Desert Eagle",
   "start": 1798664400000,
   "url": "https://www.faceit.com/en/championship/165691f7-0af8-4312-9daf-6dc6cb74ff1d/"
- },
- {
-  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 20 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 20.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798664400000,
-  "url": "https://www.faceit.com/en/championship/e8529f06-dd09-47ee-91e2-923d0d50f326/"
  },
  {
   "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
@@ -473,17 +407,6 @@
   "url": "https://www.faceit.com/en/championship/dd46cac5-d87e-496a-a821-65b183d62bb2/"
  },
  {
-  "nazwa": "Hotspawn Community | Daily 2v2 Aim | 40 EUR",
-  "platforma": "FACEIT",
-  "organizator": "Hotspawn Community",
-  "tryb": "1v1",
-  "prize": 40.0,
-  "waluta": "EUR",
-  "rzeczowa": "",
-  "start": 1798732800000,
-  "url": "https://www.faceit.com/en/championship/3047e1f9-7881-42f9-992a-0368f632d1da/"
- },
- {
   "nazwa": "M33 - Skins Cup 5x5 [4]",
   "platforma": "FACEIT",
   "organizator": "M33",
@@ -614,5 +537,71 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798745400000,
   "url": "https://www.faceit.com/en/championship/734a8c80-6a02-4b65-b3af-97c003f5b974/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798747200000,
+  "url": "https://www.faceit.com/en/championship/b47c72c2-724a-43e1-b0f4-8aa61d838ef6/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798748100000,
+  "url": "https://www.faceit.com/en/championship/73d915c4-d1ae-48ce-93f4-6e33efe21011/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798749000000,
+  "url": "https://www.faceit.com/en/championship/3c2f9519-52ed-4466-b8dd-d25ff39d3976/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798750800000,
+  "url": "https://www.faceit.com/en/championship/40fb9b47-3977-498c-83ea-1734f08bfe28/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1798751700000,
+  "url": "https://www.faceit.com/en/championship/750c5b07-610c-4d42-b7e9-da6cf0120915/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798752600000,
+  "url": "https://www.faceit.com/en/championship/33b679bb-249b-4ac3-858c-91376e1dfb9f/"
  }
 ]
