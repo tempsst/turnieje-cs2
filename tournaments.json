@@ -7,28 +7,6 @@
   "prize": null,
   "waluta": "",
   "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798675200000,
-  "url": "https://www.faceit.com/en/championship/81ac3cd7-1d23-4499-8ca2-d24e080d3043/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Galil AR | Galigator (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
-  "start": 1798678800000,
-  "url": "https://www.faceit.com/en/championship/abd7ea0b-f3b4-49d1-b846-246b9f7fb0fb/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Serpent Strike (Minimal Wear)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798704000000,
   "url": "https://www.faceit.com/en/championship/d14a6c20-9fc2-4fcc-8a66-daf060c5197d/"
  },
@@ -614,5 +592,71 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798837200000,
   "url": "https://www.faceit.com/en/championship/fa70a0de-7bfb-45fe-936d-e0e2e747437f/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - AWP",
+  "start": 1798838100000,
+  "url": "https://www.faceit.com/en/championship/eb4ca26b-ca69-498f-be91-1b01139f0e16/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798839000000,
+  "url": "https://www.faceit.com/en/championship/f21b25a8-e350-4f45-b4f7-d0b076db69b0/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798840800000,
+  "url": "https://www.faceit.com/en/championship/3859845a-9357-429b-b33e-0171d9cc49ab/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798842600000,
+  "url": "https://www.faceit.com/en/championship/67575ae8-465f-46e3-8c82-d193f49bd57c/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
+  "start": 1798844400000,
+  "url": "https://www.faceit.com/en/championship/0d62ca4a-c273-4d8b-833b-2218809137db/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1798848000000,
+  "url": "https://www.faceit.com/en/championship/5bdaf64a-2365-44fa-92a8-2386435a73c1/"
  }
 ]
