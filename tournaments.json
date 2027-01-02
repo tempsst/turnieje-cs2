@@ -1,38 +1,5 @@
 [
  {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798848000000,
-  "url": "https://www.faceit.com/en/championship/5bdaf64a-2365-44fa-92a8-2386435a73c1/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - AWP",
-  "start": 1798855200000,
-  "url": "https://www.faceit.com/en/championship/ec53cb94-0d82-45e0-a039-710b24d585ef/"
- },
- {
-  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Bronze Deco (Factory New)",
-  "platforma": "FACEIT",
-  "organizator": "SkinScannerGG",
-  "tryb": "1v1",
-  "prize": null,
-  "waluta": "",
-  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
-  "start": 1798866000000,
-  "url": "https://www.faceit.com/en/championship/635e6044-b685-4aeb-8657-f5d1a7b2a09f/"
- },
- {
   "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -240,6 +207,17 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
   "start": 1798914600000,
   "url": "https://www.faceit.com/en/championship/ff97ca37-ae14-42b9-8830-8a5e00f02170/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 100 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 100.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1798916400000,
+  "url": "https://www.faceit.com/en/championship/6808d61f-7c80-472a-8207-3374524a12d8/"
  },
  {
   "nazwa": "1v1 Showdown - 1st Place Prize - AWP | Capillary (Field-Tested)",
@@ -605,6 +583,17 @@
   "url": "https://www.faceit.com/en/championship/5d7ca1cd-d286-4a70-987d-ac877ce2c321/"
  },
  {
+  "nazwa": "Hotspawn Community | Daily 5v5 | 100 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "5v5",
+  "prize": 100.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1799002800000,
+  "url": "https://www.faceit.com/en/championship/6f2ec8d1-5c2f-43c4-ae01-eea2fb4b5497/"
+ },
+ {
   "nazwa": "Duo Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
   "platforma": "FACEIT",
   "organizator": "SkinScannerGG",
@@ -614,5 +603,60 @@
   "rzeczowa": "Duo Showdown - 1st Place Prize - Desert Eagle",
   "start": 1799004600000,
   "url": "https://www.faceit.com/en/championship/aff32c5f-4dc2-4caf-8c06-de99635d5f84/"
+ },
+ {
+  "nazwa": "Hotspawn Community | Daily 1v1 Aim | 20 EUR",
+  "platforma": "FACEIT",
+  "organizator": "Hotspawn Community",
+  "tryb": "1v1",
+  "prize": 20.0,
+  "waluta": "EUR",
+  "rzeczowa": "",
+  "start": 1799006400000,
+  "url": "https://www.faceit.com/en/championship/44f4027d-3233-498e-a616-dba6c21f5585/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1799006400000,
+  "url": "https://www.faceit.com/en/championship/950767b1-3254-462b-8377-7e50e36a4a19/"
+ },
+ {
+  "nazwa": "1v1 Showdown - 1st Place Prize - Desert Eagle | Oxide Blaze (Factory New)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "1v1 Showdown - 1st Place Prize - Desert Eagle",
+  "start": 1799008200000,
+  "url": "https://www.faceit.com/en/championship/f4a670e9-ae1b-4876-816f-c63aaa0502f3/"
+ },
+ {
+  "nazwa": "1v1 Weekend Arena pwd by SkinClub | Win ELECTRIC DREAMS CASE",
+  "platforma": "FACEIT",
+  "organizator": "Romanian Pro League",
+  "tryb": "1v1",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "Win ELECTRIC DREAMS CASE",
+  "start": 1799009100000,
+  "url": "https://www.faceit.com/en/championship/42fffc2b-9abd-4c5f-8d11-ae86be0a6f91/"
+ },
+ {
+  "nazwa": "Duo Showdown - 1st Place Prize - Galil AR | Firefight (Well-Worn)",
+  "platforma": "FACEIT",
+  "organizator": "SkinScannerGG",
+  "tryb": "2v2",
+  "prize": null,
+  "waluta": "",
+  "rzeczowa": "winners must open a ticket on our server within 72 hours of winning an",
+  "start": 1799010000000,
+  "url": "https://www.faceit.com/en/championship/ba01f578-2426-4e6c-a00d-ec2cda2a7fcb/"
  }
 ]
